@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="fa" dir="rtl" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%232563EB'/%3E%3Cstop offset='100%25' stop-color='%237C3AED'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Crect x='12' y='16' width='26' height='8' rx='4' fill='%23ffffff'/%3E%3Crect x='22' y='28' width='30' height='8' rx='4' fill='%2393C5FD'/%3E%3Crect x='14' y='40' width='20' height='8' rx='4' fill='%2334D399'/%3E%3C/svg%3E"
+    />
+    <title>زمان‌نگار — تایم‌لاین روزانه و تقویم چندلایه</title>
+    <meta
+      name="description"
+      content="برنامه تایم‌لاین روزانه افقی و عمودی با دقت ۵ دقیقه، تسک‌های چندلایه، درگ‌اند‌دراپ، دسته‌بندی و محاسبه اختیاری ساعات مطالعه و کار."
+    />
+    <meta property="og:title" content="زمان‌نگار — تایم‌لاین روزانه و تقویم چندلایه" />
+    <meta
+      property="og:description"
+      content="برنامه تایم‌لاین روزانه افقی و عمودی با دقت ۵ دقیقه، تسک‌های چندلایه، درگ‌اند‌دراپ و محاسبه اختیاری ساعات."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Vazirmatn:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-slate-50 text-slate-900 dark:bg-[#131314] dark:text-[#E3E3E3] antialiased selection:bg-blue-500/30">
+    <div id="root"></div>
+    <div
+      id="offline-fallback"
+      style="display:none;min-height:100vh;align-items:center;justify-content:center;padding:24px;text-align:center;font-family:'B Nazanin',Tahoma,sans-serif;direction:rtl;"
+    >
+      <div style="max-width:440px;background:#1b1c1d;border:1px solid #2d2e30;border-radius:16px;padding:24px;color:#e3e3e3;box-shadow:0 14px 32px rgba(0,0,0,0.45);">
+        <h1 style="margin:0 0 10px;font-size:22px;">زمان‌نگار</h1>
+        <p style="margin:0 0 18px;font-size:15px;color:#cbd5e1;line-height:1.8;">
+          برای اجرای مستقیم برنامه در مرورگر (بدون نیاز به سرور)، از نسخه آفلاین تک‌فایل استفاده کنید:
+        </p>
+        <a
+          id="offline-link"
+          href="./public/zamannegar.html"
+          style="display:inline-block;background:#8ab4f8;color:#0f172a;text-decoration:none;font-weight:700;padding:10px 20px;border-radius:10px;font-size:15px;"
+        >
+          باز کردن زمان‌نگار (نسخه آفلاین)
+        </a>
+        <p style="margin:16px 0 0;font-size:12px;color:#94a3b8;line-height:1.7;">
+          در صورت باز نشدن خودکار، فایل <code id="offline-path-hint" dir="ltr">public/zamannegar.html</code> را مستقیماً در مرورگر باز کنید.
+        </p>
+      </div>
+    </div>
+    <script id="offline-launcher" data-target="./public/zamannegar.html">
+      (function () {
+        var el = document.getElementById('offline-launcher');
+        var target = (el && el.getAttribute('data-target')) || './public/zamannegar.html';
+        var link = document.getElementById('offline-link');
+        if (link) link.setAttribute('href', target);
+
+        function showFallback() {
+          if (window.__ZAMANNEGAR_MOUNTED__) return;
+          var box = document.getElementById('offline-fallback');
+          if (box) box.style.display = 'flex';
+        }
+
+        function goOffline() {
+          if (window.__ZAMANNEGAR_MOUNTED__) return;
+          try {
+            window.location.replace(target);
+          } catch (e) {}
+          setTimeout(showFallback, 450);
+        }
+
+        var proto = window.location.protocol;
+        if (proto === 'file:' || proto === 'content:') {
+          goOffline();
+          return;
+        }
+
+        function tryRedirectOnStaticServer() {
+          if (window.__ZAMANNEGAR_MOUNTED__) return;
+          if (typeof fetch === 'function') {
+            fetch(target, { method: 'HEAD' })
+              .then(function (r) {
+                if (r.ok) goOffline();
+                else showFallback();
+              })
+              .catch(showFallback);
+          } else {
+            showFallback();
+          }
+        }
+
+        window.addEventListener(
+          'error',
+          function (ev) {
+            var node = ev && ev.target;
+            if (node && node.tagName === 'SCRIPT' && !window.__ZAMANNEGAR_MOUNTED__) {
+              tryRedirectOnStaticServer();
+            }
+          },
+          true
+        );
+
+        setTimeout(function () {
+          var root = document.getElementById('root');
+          if (!window.__ZAMANNEGAR_MOUNTED__ && (!root || root.childElementCount === 0)) {
+            tryRedirectOnStaticServer();
+          }
+        }, 2500);
+      })();
+    </script>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

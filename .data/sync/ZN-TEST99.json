@@ -1,0 +1,1 @@
+{"syncId":"ZN-TEST99","updatedAt":"2026-11-23T07:43:41.455Z","tasks":[{"id":"sync1","title":"تست همگام‌سازی","date":"2026-11-22","startMin":540,"endMin":600,"categoryId":"cat-work","completed":false,"trackInStats":false}],"categories":[{"id":"cat-work","name":"کار","color":"blue","trackByDefault":false}],"settings":null}

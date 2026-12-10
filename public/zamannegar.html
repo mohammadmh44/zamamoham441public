@@ -1,0 +1,3896 @@
+<!doctype html>
+<html lang="fa" dir="rtl" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>زمان‌نگار — تایم‌لاین روزانه و تقویم چندلایه</title>
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%232563EB'/%3E%3Cstop offset='100%25' stop-color='%237C3AED'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Crect x='12' y='16' width='26' height='8' rx='4' fill='%23FFFFFF'/%3E%3Crect x='22' y='28' width='30' height='8' rx='4' fill='%2393C5FD'/%3E%3Crect x='14' y='40' width='20' height='8' rx='4' fill='%2334D399'/%3E%3C/svg%3E"
+  />
+  <style>
+    @font-face {
+      font-family: "B Nazanin";
+      src: local("B Nazanin"), local("BNazanin"), url("data:font/woff2;base64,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") format("woff2");
+      font-weight: normal;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    /* ================= [SECTION: THEME & BASE STYLES] ================= */
+    :root {
+      --bg-canvas: #f8fafc;
+      --bg-surface: #ffffff;
+      --bg-subtle: #f1f5f9;
+      --bg-hover: #e2e8f0;
+      --border-hairline: #e2e8f0;
+      --border-grid: #f1f5f9;
+      --border-grid-sub: #f8fafc;
+      --text-primary: #0f172a;
+      --text-secondary: #475569;
+      --text-muted: #64748b;
+      --accent: #2563eb;
+      --accent-text: #ffffff;
+      --now-line: #2563eb;
+      --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.08);
+      --shadow-lg: 0 12px 28px rgba(0, 0, 0, 0.2);
+    }
+
+    html.dark {
+      --bg-canvas: #131314;
+      --bg-surface: #1b1c1d;
+      --bg-subtle: #161718;
+      --bg-hover: #262729;
+      --border-hairline: #2d2e30;
+      --border-grid: #222325;
+      --border-grid-sub: #1a1b1d;
+      --text-primary: #e3e3e3;
+      --text-secondary: #cbd5e1;
+      --text-muted: #94a3b8;
+      --accent: #8ab4f8;
+      --accent-text: #0f172a;
+      --now-line: #ffffff;
+      --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.35);
+      --shadow-lg: 0 14px 32px rgba(0, 0, 0, 0.55);
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: var(--bg-canvas);
+      color: var(--text-primary);
+      font-family: "B Nazanin", "BNazanin", "Vazirmatn", "Segoe UI", Tahoma, Arial, sans-serif;
+      font-size: 14px;
+      line-height: 1.5;
+    }
+
+    button, input, select, textarea {
+      font-family: inherit;
+      color: inherit;
+    }
+
+    button {
+      cursor: pointer;
+      border: none;
+      background: transparent;
+      padding: 0;
+    }
+
+    .mono-num {
+      font-family: "JetBrains Mono", "Cascadia Mono", Consolas, ui-monospace, monospace;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .tabular {
+      font-variant-numeric: tabular-nums;
+    }
+
+    ::-webkit-scrollbar { width: 7px; height: 7px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: rgba(148, 163, 184, 0.32); border-radius: 999px; }
+
+    /* ================= [SECTION: HEADER & TOOLBAR] ================= */
+    .top-wrap {
+      background: var(--bg-surface);
+      border-bottom: 1px solid var(--border-hairline);
+      position: sticky;
+      top: 0;
+      z-index: 30;
+    }
+
+    .top-bar {
+      max-width: 1600px;
+      margin: 0 auto;
+      padding: 10px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 17px;
+      font-weight: 700;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .brand-icon {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      flex-shrink: 0;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .nav-tabs {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      overflow-x: auto;
+    }
+
+    .nav-tab {
+      white-space: nowrap;
+      flex-shrink: 0;
+      padding: 6px 2px;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--text-muted);
+      border-bottom: 2px solid transparent;
+      transition: color 0.15s, border-color 0.15s;
+    }
+
+    .nav-tab.active {
+      color: var(--accent);
+      border-bottom-color: var(--accent);
+      font-weight: 600;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--accent);
+      color: var(--accent-text);
+      padding: 8px 14px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 600;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .btn-primary:hover { opacity: 0.92; }
+    .btn-primary:disabled { opacity: 0.5; cursor: not-allowed; }
+
+    .sub-bar {
+      max-width: 1600px;
+      margin: 0 auto;
+      padding: 8px 16px;
+      border-top: 1px solid var(--border-grid);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .toolbar-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      border: 1px solid var(--border-hairline);
+      background: var(--bg-subtle);
+      color: var(--text-primary);
+      padding: 6px 10px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 500;
+      white-space: nowrap;
+    }
+    .btn-outline:hover { background: var(--bg-hover); }
+    .btn-outline.active {
+      border-color: var(--accent);
+      color: var(--accent);
+      background: rgba(138, 180, 248, 0.12);
+    }
+
+    .segmented {
+      display: inline-flex;
+      align-items: center;
+      background: var(--bg-canvas);
+      border: 1px solid var(--border-hairline);
+      border-radius: 8px;
+      padding: 2px;
+      gap: 2px;
+    }
+
+    .seg-btn {
+      padding: 4px 9px;
+      border-radius: 6px;
+      font-size: 11px;
+      font-weight: 500;
+      color: var(--text-muted);
+      white-space: nowrap;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .seg-btn:hover:not(:disabled) {
+      color: var(--text-primary);
+    }
+
+    .seg-btn:disabled {
+      opacity: 0.35;
+      cursor: not-allowed;
+    }
+
+    .seg-btn.active {
+      background: var(--bg-surface);
+      color: var(--text-primary);
+      box-shadow: var(--shadow-sm);
+      font-weight: 600;
+    }
+
+    .date-title {
+      font-size: 14px;
+      font-weight: 700;
+      margin: 0 4px;
+    }
+
+    /* ================= [SECTION: REMINDER BANNER] ================= */
+    .reminder-banner {
+      max-width: 1600px;
+      margin: 12px auto 0;
+      padding: 0 16px;
+      display: none;
+    }
+    .reminder-banner.open { display: block; }
+    .reminder-banner-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background: rgba(245, 158, 11, 0.14);
+      border: 1px solid rgba(245, 158, 11, 0.5);
+      border-radius: 12px;
+      padding: 10px 14px;
+      color: #b45309;
+      font-size: 13px;
+    }
+    html.dark .reminder-banner-inner { color: #fde68a; }
+
+    /* ================= [SECTION: LAYOUT SHELL] ================= */
+    .main-layout {
+      max-width: 1600px;
+      margin: 0 auto;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    @media (min-width: 1024px) {
+      .main-layout {
+        flex-direction: row;
+        align-items: flex-start;
+        padding: 20px 24px;
+      }
+      .workspace-col {
+        flex: 1;
+        min-width: 0;
+      }
+      .sidebar-col {
+        width: 320px;
+        flex-shrink: 0;
+      }
+      .sidebar-col.hidden-sidebar {
+        display: none;
+      }
+    }
+    .sidebar-col.hidden-sidebar {
+      display: none;
+    }
+
+    .workspace-col {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      min-width: 0;
+    }
+
+    .card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+
+    .hint-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    /* ================= [SECTION: TIMELINE ZOOM & TOUCH LOCK BAR] ================= */
+    .timeline-top-strip {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 6px 12px;
+      background: var(--bg-subtle);
+      border-bottom: 1px solid var(--border-grid);
+    }
+
+    .zoom-group {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .zoom-btn {
+      min-width: 28px;
+      height: 26px;
+      padding: 0 7px;
+      border-radius: 6px;
+      border: 1px solid var(--border-hairline);
+      background: var(--bg-surface);
+      color: var(--text-primary);
+      font-size: 12px;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .zoom-btn:hover { background: var(--bg-hover); }
+
+    .touch-lock-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 4px 10px;
+      border-radius: 8px;
+      border: 1px solid var(--border-hairline);
+      background: var(--bg-surface);
+      color: var(--text-secondary);
+      font-size: 11px;
+      font-weight: 600;
+    }
+    .touch-lock-btn.locked {
+      border-color: #f59e0b;
+      background: rgba(245, 158, 11, 0.16);
+      color: #b45309;
+    }
+    html.dark .touch-lock-btn.locked { color: #fcd34d; }
+
+    /* ================= [SECTION: TIMELINE GRID] ================= */
+    .timeline-scroll {
+      overflow: auto;
+      position: relative;
+    }
+
+    .timeline-scroll.vertical-mode {
+      max-height: 580px;
+    }
+
+    .h-timeline-row {
+      display: flex;
+      align-items: stretch;
+    }
+
+    .boundary-btn-h {
+      width: 64px;
+      flex-shrink: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      background: var(--bg-subtle);
+      color: var(--text-muted);
+      font-size: 11px;
+      font-weight: 500;
+      border-inline-end: 1px solid var(--border-hairline);
+    }
+
+    .boundary-btn-h.end-btn {
+      border-inline-end: none;
+      border-inline-start: 1px solid var(--border-hairline);
+    }
+
+    .boundary-btn-h:hover {
+      background: var(--bg-hover);
+      color: var(--text-primary);
+    }
+
+    .boundary-btn-v {
+      width: 100%;
+      height: 36px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      background: var(--bg-subtle);
+      color: var(--text-muted);
+      font-size: 11px;
+      font-weight: 500;
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .boundary-btn-v.end-btn {
+      border-bottom: none;
+      border-top: 1px solid var(--border-hairline);
+    }
+
+    .boundary-btn-v:hover {
+      background: var(--bg-hover);
+      color: var(--text-primary);
+    }
+
+    .h-ruler {
+      height: 36px;
+      position: relative;
+      background: var(--bg-subtle);
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .h-ruler-label {
+      position: absolute;
+      top: 50%;
+      transform: translate(-50%, -50%);
+      font-size: 11px;
+      color: var(--text-muted);
+      white-space: nowrap;
+    }
+
+    .h-ruler-label.at-start { transform: translate(4px, -50%); }
+    .h-ruler-label.at-end { transform: translate(-100%, -50%); padding-right: 4px; }
+
+    .track-canvas {
+      position: relative;
+      background: var(--bg-canvas);
+      user-select: none;
+      touch-action: pan-x pan-y;
+      cursor: crosshair;
+    }
+
+    .track-canvas.touch-dragging {
+      touch-action: none;
+    }
+
+    .v-body {
+      display: flex;
+      position: relative;
+    }
+
+    .v-axis {
+      width: 62px;
+      flex-shrink: 0;
+      position: relative;
+      background: var(--bg-subtle);
+      border-right: 1px solid var(--border-hairline);
+    }
+
+    .v-axis-label {
+      position: absolute;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      font-size: 10.5px;
+      color: var(--text-muted);
+      white-space: nowrap;
+    }
+    .v-axis-label.at-start { transform: translate(-50%, 2px); }
+    .v-axis-label.at-end { transform: translate(-50%, -100%); }
+
+    .grid-line-h {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      border-left: 1px solid var(--border-grid-sub);
+      pointer-events: none;
+    }
+    .grid-line-h.hour { border-left-color: var(--border-hairline); }
+    .grid-line-h.quarter { border-left-color: var(--border-grid); }
+
+    .grid-line-v {
+      position: absolute;
+      left: 0;
+      right: 0;
+      border-top: 1px solid var(--border-grid-sub);
+      pointer-events: none;
+    }
+    .grid-line-v.hour { border-top-color: var(--border-hairline); }
+    .grid-line-v.quarter { border-top-color: var(--border-grid); }
+
+    .lane-divider {
+      position: absolute;
+      left: 0;
+      right: 0;
+      border-bottom: 1px dashed var(--border-grid);
+      pointer-events: none;
+    }
+
+    .lane-divider-v {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      border-right: 1px dashed var(--border-grid);
+      pointer-events: none;
+    }
+
+    .now-indicator-h {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      width: 1.5px;
+      background: var(--now-line);
+      z-index: 15;
+      pointer-events: none;
+    }
+    .now-indicator-h::before {
+      content: "";
+      position: absolute;
+      top: -4px;
+      left: -4px;
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: var(--now-line);
+    }
+
+    .now-indicator-v {
+      position: absolute;
+      left: 0;
+      right: 0;
+      height: 1.5px;
+      background: var(--now-line);
+      z-index: 15;
+      pointer-events: none;
+    }
+    .now-indicator-v::before {
+      content: "";
+      position: absolute;
+      left: -4px;
+      top: -4px;
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: var(--now-line);
+    }
+
+    /* ================= [SECTION: TASK BAR & VIBRANT PALETTE] ================= */
+    .task-bar {
+      position: absolute;
+      border-radius: 8px;
+      border: 1px solid transparent;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+      z-index: 10;
+      cursor: grab;
+      touch-action: pan-x pan-y;
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.16);
+      transition: box-shadow 0.15s, filter 0.15s;
+    }
+
+    .track-canvas.touch-dragging .task-bar {
+      touch-action: none;
+    }
+
+    .task-bar:hover { z-index: 20; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.28); filter: brightness(1.06); }
+    .task-bar.dragging { z-index: 25; box-shadow: var(--shadow-lg); outline: 2px solid #ffffff; cursor: grabbing; }
+    .task-bar.completed { opacity: 0.6; }
+
+    .task-bar-inner {
+      display: flex;
+      width: 100%;
+      height: 100%;
+      align-items: center;
+      gap: 5px;
+      padding: 4px 8px;
+      overflow: hidden;
+    }
+
+    .task-bar.vertical-tall .task-bar-inner {
+      align-items: flex-start;
+      padding-top: 6px;
+    }
+
+    .chk-btn {
+      width: 15px;
+      height: 15px;
+      border-radius: 4px;
+      border: 1.5px solid currentColor;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 10px;
+      font-weight: 700;
+      background: rgba(255, 255, 255, 0.14);
+    }
+
+    .task-title-btn {
+      flex: 1;
+      min-width: 0;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      text-align: right;
+      font-size: 12px;
+      font-weight: 600;
+      overflow: hidden;
+      color: inherit;
+    }
+
+    .task-title-text {
+      flex: 1;
+      min-width: 0;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .task-bar.completed .task-title-text {
+      text-decoration: line-through;
+    }
+
+    .task-dur {
+      flex-shrink: 0;
+      font-size: 10px;
+      opacity: 0.92;
+    }
+
+    .resize-handle-h-start, .resize-handle-h-end {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      width: 9px;
+      cursor: ew-resize;
+    }
+    .resize-handle-h-start { left: 0; }
+    .resize-handle-h-end { right: 0; }
+
+    .resize-handle-v-start, .resize-handle-v-end {
+      position: absolute;
+      left: 0;
+      right: 0;
+      height: 9px;
+      cursor: ns-resize;
+    }
+    .resize-handle-v-start { top: 0; }
+    .resize-handle-v-end { bottom: 0; }
+
+    .ghost-bar {
+      position: absolute;
+      border: 2px dashed var(--accent);
+      background: rgba(37, 99, 235, 0.22);
+      color: var(--accent);
+      border-radius: 8px;
+      z-index: 28;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+      font-weight: 700;
+      pointer-events: none;
+      padding: 0 8px;
+    }
+    html.dark .ghost-bar {
+      background: rgba(138, 180, 248, 0.26);
+      color: #d2e3fc;
+    }
+    .ghost-bar.cancelled {
+      border-color: rgba(244, 63, 94, 0.75);
+      background: rgba(244, 63, 94, 0.14);
+      color: #f43f5e;
+      opacity: 0.75;
+    }
+    html.dark .ghost-bar.cancelled {
+      border-color: rgba(251, 113, 133, 0.75);
+      background: rgba(251, 113, 133, 0.16);
+      color: #fda4af;
+    }
+
+    /* Vibrant Google-Calendar Inspired Colors */
+    .c-blue { background: #1a73e8; border-color: #1557b0; color: #ffffff; }
+    html.dark .c-blue { background: #1967d2; border-color: #669df6; color: #ffffff; }
+    .dot-blue { background: #1a73e8; }
+
+    .c-emerald { background: #0b8043; border-color: #076032; color: #ffffff; }
+    html.dark .c-emerald { background: #0d7a3e; border-color: #34d399; color: #ffffff; }
+    .dot-emerald { background: #0b8043; }
+
+    .c-amber { background: #e67c00; border-color: #b45309; color: #ffffff; }
+    html.dark .c-amber { background: #d96b00; border-color: #fbbf24; color: #ffffff; }
+    .dot-amber { background: #f59e0b; }
+
+    .c-rose { background: #d93025; border-color: #a50e0e; color: #ffffff; }
+    html.dark .c-rose { background: #c5221f; border-color: #f28b82; color: #ffffff; }
+    .dot-rose { background: #d93025; }
+
+    .c-violet { background: #8e24aa; border-color: #6a1b9a; color: #ffffff; }
+    html.dark .c-violet { background: #7b1fa2; border-color: #ce93d8; color: #ffffff; }
+    .dot-violet { background: #8e24aa; }
+
+    .c-teal { background: #00897b; border-color: #00695c; color: #ffffff; }
+    html.dark .c-teal { background: #00796b; border-color: #4db6ac; color: #ffffff; }
+    .dot-teal { background: #00897b; }
+
+    .c-indigo { background: #3f51b5; border-color: #283593; color: #ffffff; }
+    html.dark .c-indigo { background: #3949ab; border-color: #9fa8da; color: #ffffff; }
+    .dot-indigo { background: #3f51b5; }
+
+    .c-slate { background: #475569; border-color: #334155; color: #ffffff; }
+    html.dark .c-slate { background: #334155; border-color: #94a3b8; color: #f8fafc; }
+    .dot-slate { background: #64748b; }
+
+    /* Floating Hover Tooltip */
+    .floating-tooltip {
+      position: fixed;
+      z-index: 90;
+      pointer-events: none;
+      display: none;
+      min-width: 190px;
+      max-width: 280px;
+      padding: 8px 11px;
+      border-radius: 10px;
+      background: #0f172a;
+      color: #ffffff;
+      border: 1px solid rgba(148, 163, 184, 0.35);
+      box-shadow: var(--shadow-lg);
+      font-size: 12px;
+      direction: rtl;
+    }
+    .floating-tooltip.visible { display: block; }
+
+    /* ================= [SECTION: DAY LIST, WEEK, MONTH, SIDEBAR] ================= */
+    .section-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 16px;
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .section-title {
+      font-size: 14px;
+      font-weight: 700;
+      margin: 0;
+    }
+
+    .task-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .task-list-item {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 10px 16px;
+      border-bottom: 1px solid var(--border-grid);
+    }
+    .task-list-item:last-child { border-bottom: none; }
+
+    .dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      flex-shrink: 0;
+      display: inline-block;
+    }
+
+    .sidebar-card {
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 6px;
+      border-radius: 999px;
+      background: var(--border-hairline);
+      overflow: hidden;
+    }
+    .progress-fill {
+      height: 100%;
+      border-radius: 999px;
+      transition: width 0.2s;
+    }
+
+    .sidebar-cat-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      width: 100%;
+      padding: 6px 8px;
+      border-radius: 8px;
+      font-size: 12px;
+      transition: background 0.15s;
+    }
+    .sidebar-cat-row:hover {
+      background: var(--bg-hover);
+    }
+
+    /* Month Grid */
+    .month-grid {
+      display: grid;
+      grid-template-columns: repeat(7, minmax(0, 1fr));
+    }
+
+    .month-wd {
+      text-align: center;
+      padding: 8px 4px;
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--text-muted);
+      border-bottom: 1px solid var(--border-hairline);
+      border-left: 1px solid var(--border-hairline);
+    }
+    .month-wd:last-child { border-left: none; }
+
+    .month-cell {
+      min-height: 96px;
+      padding: 6px;
+      border-bottom: 1px solid var(--border-hairline);
+      border-left: 1px solid var(--border-hairline);
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .month-cell:nth-child(7n) { border-left: none; }
+    .month-cell.other-month { opacity: 0.45; background: var(--bg-subtle); }
+
+    .month-chip {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 4px;
+      padding: 2px 6px;
+      border-radius: 5px;
+      border: 1px solid transparent;
+      font-size: 10px;
+      text-align: right;
+      overflow: hidden;
+    }
+
+    /* Week view */
+    .week-row {
+      display: flex;
+      border-bottom: 1px solid var(--border-hairline);
+    }
+    .week-row:last-child { border-bottom: none; }
+
+    .week-day-btn {
+      width: 110px;
+      flex-shrink: 0;
+      padding: 8px 10px;
+      border-left: 1px solid var(--border-hairline);
+      text-align: right;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .week-day-btn:hover { background: var(--bg-hover); }
+
+    /* Mobile FAB */
+    .mobile-fab {
+      position: fixed;
+      bottom: 18px;
+      left: 18px;
+      width: 50px;
+      height: 50px;
+      border-radius: 16px;
+      background: var(--accent);
+      color: var(--accent-text);
+      font-size: 24px;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: var(--shadow-lg);
+      z-index: 40;
+    }
+    @media (min-width: 1024px) {
+      .mobile-fab { display: none; }
+    }
+
+    /* ================= [SECTION: MODALS & POPOVERS] ================= */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.62);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 60;
+      backdrop-filter: blur(2px);
+    }
+    .modal-backdrop.open { display: flex; }
+
+    .modal-box {
+      width: 100%;
+      max-width: 500px;
+      max-height: 92vh;
+      overflow-y: auto;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      border-radius: 16px;
+      padding: 20px;
+      box-shadow: var(--shadow-lg);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .form-field label {
+      display: block;
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--text-secondary);
+      margin-bottom: 5px;
+    }
+
+    .form-input, .form-select, .form-textarea {
+      width: 100%;
+      padding: 8px 10px;
+      border-radius: 8px;
+      border: 1px solid var(--border-hairline);
+      background: var(--bg-canvas);
+      color: var(--text-primary);
+      font-size: 13px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .swatch-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .swatch-btn {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+    }
+    .swatch-btn.selected {
+      outline: 2px solid var(--text-primary);
+      outline-offset: 2px;
+    }
+
+    .check-card {
+      border: 1px solid var(--border-hairline);
+      border-radius: 10px;
+      padding: 10px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .check-label {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      font-size: 12px;
+      cursor: pointer;
+    }
+
+    .settings-tabs {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      border-bottom: 1px solid var(--border-hairline);
+      padding-bottom: 10px;
+    }
+    .settings-tab {
+      padding: 6px 12px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-muted);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .settings-tab.active {
+      background: var(--accent);
+      color: var(--accent-text);
+    }
+
+    .status-msg {
+      border-radius: 10px;
+      padding: 8px 12px;
+      font-size: 12px;
+      font-weight: 500;
+      border: 1px solid transparent;
+    }
+    .status-msg.ok {
+      background: rgba(16, 185, 129, 0.14);
+      border-color: rgba(16, 185, 129, 0.45);
+      color: #059669;
+    }
+    html.dark .status-msg.ok { color: #6ee7b7; }
+    .status-msg.err {
+      background: rgba(244, 63, 94, 0.14);
+      border-color: rgba(244, 63, 94, 0.45);
+      color: #e11d48;
+    }
+    html.dark .status-msg.err { color: #fda4af; }
+
+    @media (max-width: 640px) {
+      .top-bar { padding: 8px 12px; gap: 8px; flex-wrap: wrap; }
+      .nav-tabs { order: 3; width: 100%; justify-content: space-between; gap: 8px; border-top: 1px solid var(--border-grid); padding-top: 6px; }
+      .sub-bar { padding: 8px 12px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ================= [SECTION: TOP BAR & TOOLBAR] ================= -->
+  <div class="top-wrap">
+    <header class="top-bar">
+      <span class="brand">
+        <svg class="brand-icon" viewBox="0 0 64 64" aria-hidden="true">
+          <defs>
+            <linearGradient id="zn-logo-grad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#2563EB" />
+              <stop offset="100%" stop-color="#7C3AED" />
+            </linearGradient>
+          </defs>
+          <rect width="64" height="64" rx="16" fill="url(#zn-logo-grad)" />
+          <rect x="12" y="16" width="26" height="8" rx="4" fill="#ffffff" />
+          <rect x="22" y="28" width="30" height="8" rx="4" fill="#93C5FD" />
+          <rect x="14" y="40" width="20" height="8" rx="4" fill="#34D399" />
+        </svg>
+        <span>زمان‌نگار</span>
+      </span>
+
+      <nav class="nav-tabs" aria-label="نمای تقویم">
+        <button type="button" class="nav-tab active" data-view="day">روزانه</button>
+        <button type="button" class="nav-tab" data-view="stacked">زیر هم</button>
+        <button type="button" class="nav-tab" data-view="week">هفتگی</button>
+        <button type="button" class="nav-tab" data-view="month">ماهانه</button>
+      </nav>
+
+      <button type="button" id="btn-new-task" class="btn-primary">
+        <span>+</span>
+        <span>تسک جدید</span>
+      </button>
+    </header>
+
+    <div class="sub-bar">
+      <div class="toolbar-group">
+        <button type="button" id="btn-today" class="btn-outline">امروز</button>
+        <div class="segmented">
+          <button type="button" id="btn-prev-date" class="seg-btn" aria-label="بازه قبل">▶</button>
+          <button type="button" id="btn-next-date" class="seg-btn" aria-label="بازه بعد">◀</button>
+        </div>
+        <h1 id="header-date-title" class="date-title">امروز</h1>
+        <div class="segmented" role="group" aria-label="بازگشت و انجام مجدد">
+          <button type="button" id="btn-undo" class="seg-btn" aria-label="بازگشت (Ctrl+Z)" title="بازگشت (Ctrl+Z)" disabled>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 5.5 5.5a5.5 5.5 0 0 1-5.5 5.5H11"/></svg>
+          </button>
+          <button type="button" id="btn-redo" class="seg-btn" aria-label="انجام مجدد (Ctrl+Y)" title="انجام مجدد (Ctrl+Y)" disabled>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 14 5-5-5-5"/><path d="M20 9H9.5A5.5 5.5 0 0 0 4 14.5A5.5 5.5 0 0 0 9.5 20H13"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="toolbar-group">
+        <button type="button" id="btn-rotate" class="btn-outline" aria-label="چرخش تایم‌لاین">
+          <span id="rotate-label">چیدمان: افقی</span>
+        </button>
+
+        <div class="segmented" role="group" aria-label="دقت خط زمان">
+          <button type="button" class="seg-btn" data-gran="5">۵د</button>
+          <button type="button" class="seg-btn active" data-gran="15">۱۵د</button>
+          <button type="button" class="seg-btn" data-gran="30">۳۰د</button>
+          <button type="button" class="seg-btn" data-gran="60">۱س</button>
+        </div>
+
+        <button type="button" id="btn-settings" class="btn-outline" aria-label="تنظیمات">⚙ تنظیمات</button>
+        <button type="button" id="btn-toggle-sidebar" class="btn-outline active" aria-label="گزارش و دسته‌ها">گزارش و دسته‌ها</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= [SECTION: ACTIVE REMINDER BANNER] ================= -->
+  <div id="reminder-banner" class="reminder-banner" role="alert">
+    <div class="reminder-banner-inner">
+      <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+        <strong>🔔 یادآور:</strong>
+        <span id="reminder-banner-text"></span>
+      </div>
+      <button type="button" id="reminder-banner-close" style="font-weight:700;padding:2px 8px;">✕</button>
+    </div>
+  </div>
+
+  <!-- ================= [SECTION: MAIN WORKSPACE] ================= -->
+  <main class="main-layout">
+    <div id="workspace" class="workspace-col"></div>
+    <aside id="sidebar" class="sidebar-col card sidebar-card"></aside>
+  </main>
+
+  <button type="button" id="btn-fab" class="mobile-fab" aria-label="افزودن سریع تسک">+</button>
+
+  <!-- Floating Tooltip -->
+  <div id="floating-tooltip" class="floating-tooltip" role="tooltip"></div>
+
+  <!-- ================= [SECTION: TASK QUICK ACTION POPOVER] ================= -->
+  <div id="action-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="اقدامات تسک">
+    <div class="modal-box" style="max-width:410px;padding:0;overflow:hidden;">
+      <div id="action-header" style="padding:14px 16px;color:#ffffff;display:flex;justify-content:space-between;align-items:flex-start;gap:10px;">
+        <div style="min-width:0;flex:1;">
+          <div id="action-cat" style="font-size:11px;opacity:0.9;"></div>
+          <h3 id="action-title" style="margin:4px 0 0;font-size:16px;font-weight:700;"></h3>
+          <div id="action-meta" style="margin-top:6px;font-size:12px;opacity:0.95;"></div>
+        </div>
+        <button type="button" id="action-close" aria-label="بستن" style="background:rgba(0,0,0,0.2);color:#fff;border-radius:8px;padding:4px 8px;font-size:15px;">✕</button>
+      </div>
+
+      <div style="padding:16px;display:flex;flex-direction:column;gap:10px;">
+        <p id="action-notes" style="display:none;margin:0;padding:8px 10px;border-radius:8px;background:var(--bg-subtle);font-size:12px;"></p>
+
+        <div class="grid-2">
+          <button type="button" id="act-complete" class="btn-outline" style="justify-content:center;padding:9px 10px;"></button>
+          <button type="button" id="act-edit" class="btn-outline" style="justify-content:center;padding:9px 10px;">✎ ویرایش</button>
+          <button type="button" id="act-copy-tomorrow" class="btn-outline" style="justify-content:center;padding:9px 10px;border-color:rgba(37,99,235,0.4);color:var(--accent);">⧉ کپی به فردا</button>
+          <button type="button" id="act-repeat-toggle" class="btn-outline" style="justify-content:center;padding:9px 10px;">↻ تکرار (Repeat)</button>
+        </div>
+
+        <div id="act-repeat-panel" class="check-card" style="display:none;background:rgba(139,92,246,0.06);border-color:rgba(139,92,246,0.35);">
+          <div style="font-size:12px;font-weight:600;">تکرار خودکار در روزهای آینده</div>
+          <div class="grid-2">
+            <button type="button" id="rep-daily-7" class="btn-outline" style="justify-content:center;">هر روز (۷ روز)</button>
+            <button type="button" id="rep-weekly-4" class="btn-outline" style="justify-content:center;">هر هفته (۴ هفته)</button>
+            <button type="button" id="rep-month" class="btn-outline" style="grid-column:span 2;justify-content:center;">تکرار روزانه تا پایان این ماه</button>
+          </div>
+          <div style="display:flex;align-items:center;gap:8px;border-top:1px solid var(--border-hairline);padding-top:8px;">
+            <label for="rep-custom-days" style="font-size:11px;color:var(--text-muted);">تکرار به تعداد روز:</label>
+            <input id="rep-custom-days" type="number" min="1" max="60" value="7" dir="ltr" class="form-input mono-num" style="width:68px;padding:4px 8px;text-align:center;" />
+            <button type="button" id="rep-custom-apply" class="btn-primary" style="margin-right:auto;padding:5px 12px;">اعمال</button>
+          </div>
+        </div>
+
+        <button type="button" id="act-delete" class="btn-outline" style="justify-content:center;padding:9px 10px;color:#fb7185;border-color:rgba(251,113,133,0.4);">🗑 حذف تسک</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= [SECTION: TASK MODAL] ================= -->
+  <div id="task-modal" class="modal-backdrop" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <div style="display:flex;align-items:center;justify-content:space-between;">
+        <h2 id="task-modal-heading" style="margin:0;font-size:15px;font-weight:700;">تسک جدید</h2>
+        <button type="button" id="task-modal-close" aria-label="بستن" style="font-size:18px;padding:4px 8px;">✕</button>
+      </div>
+      <form id="task-form" style="display:flex;flex-direction:column;gap:12px;">
+        <p id="task-error" style="display:none;margin:0;padding:8px;border-radius:8px;background:rgba(251,113,133,0.15);color:#fb7185;font-size:12px;"></p>
+
+        <div class="form-field">
+          <label for="f-title">عنوان تسک</label>
+          <input id="f-title" class="form-input" type="text" placeholder="مثلاً: مطالعه زبان، کلاس تخصصی، خواب..." />
+        </div>
+
+        <div class="grid-2">
+          <div class="form-field">
+            <label for="f-date">تاریخ</label>
+            <input id="f-date" class="form-input mono-num" type="date" dir="ltr" />
+          </div>
+          <div class="form-field">
+            <label for="f-cat">دسته‌بندی</label>
+            <select id="f-cat" class="form-select"></select>
+          </div>
+        </div>
+
+        <div class="check-card">
+          <div style="display:flex;justify-content:space-between;font-size:12px;">
+            <span>بازه زمانی (دقت ۵ دقیقه)</span>
+            <strong id="f-dur-preview" style="color:var(--accent);">۱ ساعت</strong>
+          </div>
+          <div class="grid-2" dir="ltr">
+            <div>
+              <div style="font-size:11px;color:var(--text-muted);text-align:right;margin-bottom:4px;">شروع</div>
+              <div style="display:flex;gap:4px;align-items:center;">
+                <select id="f-sh" class="form-select mono-num"></select>
+                <span>:</span>
+                <select id="f-sm" class="form-select mono-num"></select>
+                <select id="f-sp" class="form-select mono-num" style="display:none;width:72px;">
+                  <option value="AM">AM</option>
+                  <option value="PM">PM</option>
+                </select>
+              </div>
+            </div>
+            <div>
+              <div style="font-size:11px;color:var(--text-muted);text-align:right;margin-bottom:4px;">پایان</div>
+              <div style="display:flex;gap:4px;align-items:center;">
+                <select id="f-eh" class="form-select mono-num"></select>
+                <span>:</span>
+                <select id="f-em" class="form-select mono-num"></select>
+                <select id="f-ep" class="form-select mono-num" style="display:none;width:72px;">
+                  <option value="AM">AM</option>
+                  <option value="PM">PM</option>
+                </select>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="form-field">
+            <label>رنگ نوار</label>
+            <div id="f-colors" class="swatch-row"></div>
+          </div>
+          <div class="form-field">
+            <label for="f-lane">لایه خط زمان</label>
+            <select id="f-lane" class="form-select">
+              <option value="auto">خودکار (چندلایه هوشمند)</option>
+              <option value="0">لایه ۱</option>
+              <option value="1">لایه ۲</option>
+              <option value="2">لایه ۳</option>
+              <option value="3">لایه ۴</option>
+              <option value="4">لایه ۵</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-field">
+          <label for="f-reminder">یادآور / نوتیفیکیشن این تسک</label>
+          <select id="f-reminder" class="form-select">
+            <option value="none">بدون یادآور</option>
+            <option value="0">دقیقاً سر ساعت شروع</option>
+            <option value="5">۵ دقیقه قبل از شروع</option>
+            <option value="10">۱۰ دقیقه قبل از شروع</option>
+            <option value="15">۱۵ دقیقه قبل از شروع</option>
+            <option value="30">۳۰ دقیقه قبل از شروع</option>
+          </select>
+        </div>
+
+        <div class="check-card">
+          <label class="check-label">
+            <input type="checkbox" id="f-completed" />
+            <span>این تسک تکمیل (کامپلیت) شده است</span>
+          </label>
+          <label class="check-label">
+            <input type="checkbox" id="f-track" />
+            <span>
+              <strong>محاسبه زمان این تسک در گزارش ساعات</strong>
+              <span style="display:block;font-size:11px;color:var(--text-muted);">به صورت پیش‌فرض همه تسک‌ها در آمار حساب نمی‌شوند.</span>
+            </span>
+          </label>
+        </div>
+
+        <div class="form-field">
+          <label for="f-notes">یادداشت (اختیاری)</label>
+          <textarea id="f-notes" class="form-textarea" rows="2"></textarea>
+        </div>
+
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:4px;">
+          <button type="button" id="f-delete-btn" class="btn-outline" style="color:#fb7185;border-color:rgba(251,113,133,0.4);display:none;">حذف تسک</button>
+          <span id="f-delete-spacer"></span>
+          <div style="display:flex;gap:8px;">
+            <button type="button" id="f-cancel-btn" class="btn-outline">انصراف</button>
+            <button type="submit" class="btn-primary">ذخیره</button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ================= [SECTION: CATEGORY MODAL] ================= -->
+  <div id="cat-modal" class="modal-backdrop" role="dialog" aria-modal="true">
+    <div class="modal-box" style="max-width:400px;">
+      <div style="display:flex;align-items:center;justify-content:space-between;">
+        <h2 id="cat-modal-heading" style="margin:0;font-size:15px;font-weight:700;">دسته‌بندی جدید</h2>
+        <button type="button" id="cat-modal-close" aria-label="بستن" style="font-size:18px;padding:4px 8px;">✕</button>
+      </div>
+      <form id="cat-form" style="display:flex;flex-direction:column;gap:12px;">
+        <div class="form-field">
+          <label for="c-name">نام دسته‌بندی</label>
+          <input id="c-name" class="form-input" type="text" placeholder="مثلاً: مطالعه زبان" />
+        </div>
+        <div class="form-field">
+          <label>رنگ پیش‌فرض</label>
+          <div id="c-colors" class="swatch-row"></div>
+        </div>
+        <label class="check-label check-card">
+          <input type="checkbox" id="c-track" />
+          <span><strong>محاسبه خودکار تسک‌های این دسته در گزارش ساعات</strong></span>
+        </label>
+        <div style="display:flex;justify-content:space-between;gap:8px;">
+          <button type="button" id="c-delete-btn" class="btn-outline" style="color:#fb7185;display:none;">حذف دسته</button>
+          <span></span>
+          <div style="display:flex;gap:8px;">
+            <button type="button" id="c-cancel-btn" class="btn-outline">انصراف</button>
+            <button type="submit" class="btn-primary">ذخیره</button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ================= [SECTION: SETTINGS MODAL] ================= -->
+  <div id="settings-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="تنظیمات زمان‌نگار">
+    <div class="modal-box" style="max-width:600px;">
+      <div style="display:flex;align-items:center;justify-content:space-between;">
+        <h2 style="margin:0;font-size:16px;font-weight:700;">تنظیمات زمان‌نگار</h2>
+        <button type="button" id="settings-modal-close" aria-label="بستن تنظیمات" style="font-size:18px;padding:4px 8px;">✕</button>
+      </div>
+
+      <div class="settings-tabs" role="tablist">
+        <button type="button" class="settings-tab active" data-stab="general">ظاهر و زمان</button>
+        <button type="button" class="settings-tab" data-stab="categories">دسته‌بندی‌ها</button>
+        <button type="button" class="settings-tab" data-stab="notifications">اعلان‌ها</button>
+        <button type="button" class="settings-tab" data-stab="sync">همگام‌سازی و پشتیبان</button>
+      </div>
+
+      <!-- Tab: General -->
+      <div id="stab-general" class="stab-pane" style="display:flex;flex-direction:column;gap:12px;">
+        <div class="check-card" style="flex-direction:row;align-items:center;justify-content:space-between;">
+          <div>
+            <div style="font-size:13px;font-weight:600;">تم برنامه</div>
+            <div style="font-size:11px;color:var(--text-muted);">تغییر بین تیره و روشن بدون پرش یا ریلود</div>
+          </div>
+          <div class="segmented">
+            <button type="button" id="set-theme-dark" class="seg-btn">تیره</button>
+            <button type="button" id="set-theme-light" class="seg-btn">روشن</button>
+          </div>
+        </div>
+
+        <div class="check-card" style="flex-direction:row;align-items:center;justify-content:space-between;">
+          <div>
+            <div style="font-size:13px;font-weight:600;">فرمت نمایش ساعت</div>
+            <div style="font-size:11px;color:var(--text-muted);">۱۲ ساعته (AM / PM) یا ۲۴ ساعته</div>
+          </div>
+          <div class="segmented">
+            <button type="button" id="set-fmt-12" class="seg-btn">AM / PM (۱۲س)</button>
+            <button type="button" id="set-fmt-24" class="seg-btn">۲۴ ساعته</button>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="check-card">
+            <div style="font-size:12px;font-weight:600;">چیدمان خط زمان</div>
+            <div class="segmented" style="display:grid;grid-template-columns:1fr 1fr;">
+              <button type="button" id="set-ori-h" class="seg-btn">افقی</button>
+              <button type="button" id="set-ori-v" class="seg-btn">عمودی</button>
+            </div>
+          </div>
+          <div class="check-card">
+            <div style="font-size:12px;font-weight:600;">دقت خط زمان</div>
+            <div class="segmented" style="display:grid;grid-template-columns:repeat(4,1fr);">
+              <button type="button" class="seg-btn" data-set-gran="5">۵د</button>
+              <button type="button" class="seg-btn" data-set-gran="15">۱۵د</button>
+              <button type="button" class="seg-btn" data-set-gran="30">۳۰د</button>
+              <button type="button" class="seg-btn" data-set-gran="60">۱س</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab: Categories -->
+      <div id="stab-categories" class="stab-pane" style="display:none;flex-direction:column;gap:10px;">
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;">
+          <span style="font-size:12px;color:var(--text-muted);">مدیریت دسته‌بندی‌ها و رنگ پیش‌فرض</span>
+          <button type="button" id="set-add-cat" class="btn-primary">+ دسته جدید</button>
+        </div>
+        <div id="set-cat-list" style="display:flex;flex-direction:column;gap:6px;"></div>
+      </div>
+
+      <!-- Tab: Notifications -->
+      <div id="stab-notifications" class="stab-pane" style="display:none;flex-direction:column;gap:12px;">
+        <label class="check-card check-label" style="justify-content:space-between;align-items:center;">
+          <span>
+            <strong style="display:block;font-size:13px;">فعال‌سازی یادآور و نوتیفیکیشن تسک‌ها</strong>
+            <span style="font-size:11px;color:var(--text-muted);">پخش زنگ ملایم + اعلان مرورگر و بنر داخل برنامه</span>
+          </span>
+          <input type="checkbox" id="set-notif-enabled" />
+        </label>
+
+        <div class="form-field">
+          <label for="set-default-reminder">زمان یادآور پیش‌فرض برای تسک‌های جدید</label>
+          <select id="set-default-reminder" class="form-select">
+            <option value="none">بدون یادآور پیش‌فرض</option>
+            <option value="0">دقیقاً سر ساعت شروع</option>
+            <option value="5">۵ دقیقه قبل از شروع</option>
+            <option value="10">۱۰ دقیقه قبل از شروع</option>
+            <option value="15">۱۵ دقیقه قبل از شروع</option>
+            <option value="30">۳۰ دقیقه قبل از شروع</option>
+          </select>
+        </div>
+
+        <div style="display:flex;flex-wrap:wrap;gap:8px;">
+          <button type="button" id="set-notif-perm" class="btn-outline" style="border-color:rgba(37,99,235,0.4);color:var(--accent);">درخواست مجوز نوتیفیکیشن مرورگر</button>
+          <button type="button" id="set-notif-test" class="btn-outline">🔊 تست صدای اعلان</button>
+        </div>
+      </div>
+
+      <!-- Tab: Sync & Backup -->
+      <div id="stab-sync" class="stab-pane" style="display:none;flex-direction:column;gap:12px;">
+        <div id="sync-status-msg" class="status-msg" style="display:none;"></div>
+
+        <div class="check-card">
+          <div style="display:flex;justify-content:space-between;align-items:center;">
+            <strong style="font-size:13px;">☁ همگام‌سازی ابری بین ویندوز و اندروید</strong>
+            <span id="set-last-sync" style="font-size:11px;color:var(--text-muted);"></span>
+          </div>
+          <p style="margin:0;font-size:11px;color:var(--text-muted);">یک کد اختصاصی مشترک انتخاب کنید و در هر دستگاه «ارسال به ابر» یا «دریافت از ابر» را بزنید.</p>
+          <div class="grid-2">
+            <div class="form-field">
+              <label for="set-sync-key">کد همگام‌سازی (Sync Key)</label>
+              <input id="set-sync-key" class="form-input mono-num" dir="ltr" type="text" placeholder="ZN-ALI2026" />
+            </div>
+            <div class="form-field">
+              <label for="set-sync-url">آدرس سرور همگام‌سازی</label>
+              <input id="set-sync-url" class="form-input mono-num" dir="ltr" type="url" />
+            </div>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;">
+            <button type="button" id="set-sync-push" class="btn-primary">↑ ارسال به ابر</button>
+            <button type="button" id="set-sync-pull" class="btn-outline">↓ دریافت از ابر</button>
+          </div>
+        </div>
+
+        <div class="check-card">
+          <strong style="font-size:13px;">همگام‌سازی دائمی با GitHub Gist (اختیاری)</strong>
+          <div class="grid-2">
+            <div class="form-field">
+              <label for="set-gist-token">GitHub Token (gist)</label>
+              <input id="set-gist-token" class="form-input mono-num" dir="ltr" type="password" placeholder="ghp_..." />
+            </div>
+            <div class="form-field">
+              <label for="set-gist-id">Gist ID</label>
+              <input id="set-gist-id" class="form-input mono-num" dir="ltr" type="text" placeholder="خودکار ساخته می‌شود" />
+            </div>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;">
+            <button type="button" id="set-gist-push" class="btn-outline" style="border-color:rgba(16,185,129,0.45);color:#10b981;">ذخیره در Gist</button>
+            <button type="button" id="set-gist-pull" class="btn-outline">دریافت از Gist</button>
+          </div>
+        </div>
+
+        <div class="check-card" style="flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:space-between;">
+          <div>
+            <strong style="font-size:13px;">پشتیبان‌گیری دستی (JSON)</strong>
+            <div style="font-size:11px;color:var(--text-muted);">خروجی یا بازیابی آفلاین فایل پشتیبان</div>
+          </div>
+          <div style="display:flex;gap:8px;">
+            <button type="button" id="btn-export" class="btn-outline">پشتیبان (Export)</button>
+            <button type="button" id="btn-import" class="btn-outline">بازیابی (Import)</button>
+            <input type="file" id="import-file-input" accept="application/json" style="display:none;" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      /* ================= [SECTION: CONSTANTS & TIME UTILS] ================= */
+      var MINUTES_IN_DAY = 1440;
+      var COLORS = ['blue', 'emerald', 'amber', 'rose', 'violet', 'teal', 'indigo', 'slate'];
+      var PERSIAN_DIGITS = ['۰', '۱', '۲', '۳', '۴', '۵', '۶', '۷', '۸', '۹'];
+      var DEFAULT_SYNC_SERVER_TOKEN = '__DEFAULT_SYNC_SERVER__';
+      var DEFAULT_SYNC_SERVER =
+        DEFAULT_SYNC_SERVER_TOKEN.indexOf('http') === 0
+          ? DEFAULT_SYNC_SERVER_TOKEN
+          : (typeof location !== 'undefined' && location.protocol.indexOf('http') === 0
+              ? location.origin
+              : 'https://ais-pre-brewz22hob3rjj7yg3mf42-107775545868.europe-west2.run.app');
+
+      function faNum(val) {
+        return String(val).replace(/\d/g, function (d) { return PERSIAN_DIGITS[Number(d)]; });
+      }
+
+      function snapMin(min, step, minVal, maxVal) {
+        step = step || 5;
+        minVal = minVal == null ? 0 : minVal;
+        maxVal = maxVal == null ? MINUTES_IN_DAY : maxVal;
+        var s = Math.round(min / step) * step;
+        return Math.max(minVal, Math.min(maxVal, s));
+      }
+
+      function fmtTime(m, format, isEndBoundary) {
+        var c = Math.max(0, Math.min(MINUTES_IN_DAY, Math.round(m)));
+        format = format || '12h';
+        if (format === '24h') {
+          if (c === MINUTES_IN_DAY) return isEndBoundary ? '24:00' : '00:00';
+          var h24 = Math.floor(c / 60);
+          var mn24 = c % 60;
+          return String(h24).padStart(2, '0') + ':' + String(mn24).padStart(2, '0');
+        }
+        var wrapped = c === MINUTES_IN_DAY ? 0 : c;
+        var hour24 = Math.floor(wrapped / 60);
+        var min = wrapped % 60;
+        var period = hour24 >= 12 ? 'PM' : 'AM';
+        var hour12 = hour24 % 12 === 0 ? 12 : hour24 % 12;
+        return hour12 + ':' + String(min).padStart(2, '0') + ' ' + period;
+      }
+
+      function fmtAxisHour(m, format) {
+        if ((format || '12h') === '24h') {
+          return fmtTime(m, '24h', false);
+        }
+        var c = Math.max(0, Math.min(MINUTES_IN_DAY, Math.round(m)));
+        var wrapped = c === MINUTES_IN_DAY ? 0 : c;
+        var h24 = Math.floor(wrapped / 60);
+        var period = h24 >= 12 ? 'PM' : 'AM';
+        var h12 = h24 % 12 === 0 ? 12 : h24 % 12;
+        return h12 + ' ' + period;
+      }
+
+      function to12Parts(m) {
+        var c = Math.max(0, Math.min(MINUTES_IN_DAY - 1, Math.round(m)));
+        var h24 = Math.floor(c / 60);
+        var mn = c % 60;
+        var period = h24 >= 12 ? 'PM' : 'AM';
+        var h12 = h24 % 12 === 0 ? 12 : h24 % 12;
+        return { hour12: h12, minute: mn, period: period };
+      }
+
+      function from12Parts(h12, mn, period) {
+        var h24 = h12 % 12;
+        if (period === 'PM') h24 += 12;
+        return h24 * 60 + mn;
+      }
+
+      function fmtDurFa(mins) {
+        var s = Math.max(0, Math.round(mins));
+        var h = Math.floor(s / 60);
+        var m = s % 60;
+        if (h === 0) return faNum(m) + ' دقیقه';
+        if (m === 0) return faNum(h) + ' ساعت';
+        return faNum(h) + ' ساعت و ' + faNum(m) + ' دقیقه';
+      }
+
+      function fmtDurCompact(mins) {
+        var s = Math.max(0, Math.round(mins));
+        var h = Math.floor(s / 60);
+        var m = s % 60;
+        if (h === 0) return m + 'm';
+        if (m === 0) return h + 'h';
+        return h + 'h ' + m + 'm';
+      }
+
+      function toDateKey(d) {
+        return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+      }
+
+      function parseDateKey(k) {
+        var p = k.split('-').map(Number);
+        return new Date(p[0], (p[1] || 1) - 1, p[2] || 1, 12, 0, 0, 0);
+      }
+
+      function addDays(k, delta) {
+        var d = parseDateKey(k);
+        d.setDate(d.getDate() + delta);
+        return toDateKey(d);
+      }
+
+      function getWeekKeys(k) {
+        var d = parseDateKey(k);
+        var off = (d.getDay() + 1) % 7;
+        var start = addDays(k, -off);
+        var res = [];
+        for (var i = 0; i < 7; i++) res.push(addDays(start, i));
+        return res;
+      }
+
+      function fmtPersianDate(k) {
+        var d = parseDateKey(k);
+        try {
+          var wd = new Intl.DateTimeFormat('fa-IR-u-ca-persian', { weekday: 'long' }).format(d);
+          var dn = new Intl.DateTimeFormat('fa-IR-u-ca-persian', { day: 'numeric' }).format(d);
+          var mn = new Intl.DateTimeFormat('fa-IR-u-ca-persian', { month: 'long' }).format(d);
+          var yr = new Intl.DateTimeFormat('fa-IR-u-ca-persian', { year: 'numeric' }).format(d);
+          return { full: wd + '، ' + dn + ' ' + mn + ' ' + yr, short: dn + ' ' + mn, weekday: wd, dayNumber: dn, monthYear: mn + ' ' + yr };
+        } catch (e) {
+          return { full: k, short: k, weekday: '', dayNumber: k.slice(-2), monthYear: k.slice(0, 7) };
+        }
+      }
+
+      function getMonthKey(k) {
+        var d = parseDateKey(k);
+        try {
+          var parts = new Intl.DateTimeFormat('en-u-ca-persian', { year: 'numeric', month: '2-digit' }).formatToParts(d);
+          var y = parts.find(function (p) { return p.type === 'year'; }).value;
+          var m = parts.find(function (p) { return p.type === 'month'; }).value;
+          return y + '-' + m;
+        } catch (e) {
+          return k.slice(0, 7);
+        }
+      }
+
+      function getMonthGrid(anchor) {
+        var target = getMonthKey(anchor);
+        var first = anchor;
+        for (var i = 0; i < 35; i++) {
+          var prev = addDays(first, -1);
+          if (getMonthKey(prev) !== target) break;
+          first = prev;
+        }
+        var fdt = parseDateKey(first);
+        var off = (fdt.getDay() + 1) % 7;
+        var gridStart = addDays(first, -off);
+        var cells = [];
+        for (var j = 0; j < 42; j++) {
+          var ck = addDays(gridStart, j);
+          cells.push({ dateKey: ck, inMonth: getMonthKey(ck) === target });
+        }
+        return { monthLabel: fmtPersianDate(anchor).monthYear, cells: cells };
+      }
+
+      /* ================= [SECTION: STATE & STORAGE] ================= */
+      var STORAGE_KEY = 'zamannegar_html_v1';
+      var memoryFallback = null;
+
+      function generateSyncKey() {
+        var chars = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+        var code = 'ZN-';
+        for (var i = 0; i < 6; i++) {
+          code += chars.charAt(Math.floor(Math.random() * chars.length));
+        }
+        return code;
+      }
+
+      function defaultSettings() {
+        return {
+          orientation: 'horizontal',
+          viewMode: 'day',
+          granularity: 15,
+          stackedCount: 3,
+          theme: 'dark',
+          statsPeriod: 'week',
+          showStatsSidebar: true,
+          timeFormat: '12h',
+          zoom: 1,
+          notificationsEnabled: true,
+          defaultReminderMinutes: 5,
+          syncKey: generateSyncKey(),
+          syncServerUrl: DEFAULT_SYNC_SERVER,
+          gistToken: '',
+          gistId: '',
+          lastSyncedAt: ''
+        };
+      }
+
+      function defaultData() {
+        var today = toDateKey(new Date());
+        return {
+          settings: defaultSettings(),
+          categories: [
+            { id: 'cat-sleep', name: 'خواب و استراحت', color: 'slate', trackByDefault: false },
+            { id: 'cat-class', name: 'کلاس و دانشگاه', color: 'blue', trackByDefault: false },
+            { id: 'cat-lang', name: 'مطالعه زبان', color: 'emerald', trackByDefault: true },
+            { id: 'cat-study', name: 'درس و مطالعه', color: 'violet', trackByDefault: true },
+            { id: 'cat-work', name: 'کار و پروژه', color: 'amber', trackByDefault: false },
+            { id: 'cat-sport', name: 'ورزش', color: 'teal', trackByDefault: false }
+          ],
+          tasks: [
+            { id: 's1', title: 'خواب', date: today, startMin: 0, endMin: 405, categoryId: 'cat-sleep', completed: true, trackInStats: false, reminderMinutes: null },
+            { id: 's2', title: 'صبحانه و برنامه', date: today, startMin: 420, endMin: 465, categoryId: 'cat-work', completed: true, trackInStats: false, reminderMinutes: null },
+            { id: 's3', title: 'کلاس تخصصی', date: today, startMin: 600, endMin: 720, categoryId: 'cat-class', completed: false, trackInStats: false, reminderMinutes: 5 },
+            { id: 's4', title: 'مطالعه زبان', date: today, startMin: 600, endMin: 720, categoryId: 'cat-lang', completed: true, trackInStats: true, reminderMinutes: 5 },
+            { id: 's5', title: 'مطالعه درس اصلی', date: today, startMin: 840, endMin: 960, categoryId: 'cat-study', completed: true, trackInStats: true, reminderMinutes: 5 },
+            { id: 's6', title: 'تمرین مکالمه زبان', date: today, startMin: 1050, endMin: 1110, categoryId: 'cat-lang', completed: false, trackInStats: true, reminderMinutes: 10 }
+          ]
+        };
+      }
+
+      function mergeSettings(rawSettings) {
+        var defs = defaultSettings();
+        var merged = Object.assign({}, defs, rawSettings || {});
+        if (!merged.syncKey || merged.syncKey.length < 4) merged.syncKey = defs.syncKey;
+        if (!merged.syncServerUrl) merged.syncServerUrl = DEFAULT_SYNC_SERVER;
+        if (!merged.timeFormat) merged.timeFormat = '12h';
+        if (typeof merged.zoom !== 'number') merged.zoom = 1;
+        if (typeof merged.showStatsSidebar !== 'boolean') merged.showStatsSidebar = true;
+        return merged;
+      }
+
+      function loadState() {
+        try {
+          var raw = localStorage.getItem(STORAGE_KEY);
+          if (raw) {
+            var parsed = JSON.parse(raw);
+            if (parsed && Array.isArray(parsed.tasks) && Array.isArray(parsed.categories)) {
+              parsed.settings = mergeSettings(parsed.settings);
+              return parsed;
+            }
+          }
+        } catch (e) {}
+        return memoryFallback || defaultData();
+      }
+
+      function saveState() {
+        memoryFallback = state;
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+        } catch (e) {}
+      }
+
+      var state = loadState();
+      var anchorDateKey = toDateKey(new Date());
+      var suppressClick = false;
+      var touchLock = false;
+      var activeTooltipTaskId = null;
+      var undoStack = [];
+      var redoStack = [];
+
+      function cloneTasksSnapshot() {
+        return JSON.parse(JSON.stringify(state.tasks));
+      }
+
+      function syncUndoRedoButtons() {
+        var uBtn = document.getElementById('btn-undo');
+        var rBtn = document.getElementById('btn-redo');
+        if (uBtn) uBtn.disabled = undoStack.length === 0;
+        if (rBtn) rBtn.disabled = redoStack.length === 0;
+      }
+
+      function pushUndo() {
+        undoStack.push(cloneTasksSnapshot());
+        if (undoStack.length > 60) undoStack.shift();
+        redoStack = [];
+        syncUndoRedoButtons();
+      }
+
+      function performUndo() {
+        if (!undoStack.length) return;
+        redoStack.push(cloneTasksSnapshot());
+        if (redoStack.length > 60) redoStack.shift();
+        state.tasks = undoStack.pop();
+        saveState();
+        renderAll();
+      }
+
+      function performRedo() {
+        if (!redoStack.length) return;
+        undoStack.push(cloneTasksSnapshot());
+        if (undoStack.length > 60) undoStack.shift();
+        state.tasks = redoStack.pop();
+        saveState();
+        renderAll();
+      }
+
+      /* ================= [SECTION: TOOLTIP] ================= */
+      var tooltipEl = document.getElementById('floating-tooltip');
+
+      function showTooltip(task, cat, clientX, clientY) {
+        if (!task) return;
+        activeTooltipTaskId = task.id;
+        var fmt = state.settings.timeFormat || '12h';
+        var dur = Math.max(5, task.endMin - task.startMin);
+        tooltipEl.innerHTML = '';
+        var titleDiv = el('div', '', task.title);
+        titleDiv.style.fontWeight = '700';
+        titleDiv.style.fontSize = '12.5px';
+        tooltipEl.appendChild(titleDiv);
+
+        var catDiv = el('div', '', (cat ? cat.name : 'سایر'));
+        catDiv.style.fontSize = '11px';
+        catDiv.style.opacity = '0.8';
+        tooltipEl.appendChild(catDiv);
+
+        var timeDiv = el('div', 'mono-num', fmtTime(task.startMin, fmt) + ' – ' + fmtTime(task.endMin, fmt, true) + ' (' + fmtDurCompact(dur) + ')');
+        timeDiv.dir = 'ltr';
+        timeDiv.style.marginTop = '4px';
+        timeDiv.style.fontSize = '11px';
+        timeDiv.style.color = '#93c5fd';
+        tooltipEl.appendChild(timeDiv);
+
+        tooltipEl.classList.add('visible');
+        positionTooltip(clientX, clientY);
+      }
+
+      function positionTooltip(clientX, clientY) {
+        if (!tooltipEl.classList.contains('visible')) return;
+        var w = tooltipEl.offsetWidth || 220;
+        var h = tooltipEl.offsetHeight || 70;
+        var left = Math.min(window.innerWidth - w - 10, Math.max(10, clientX + 12));
+        var top = clientY - h - 14;
+        if (top < 10) top = clientY + 18;
+        tooltipEl.style.left = left + 'px';
+        tooltipEl.style.top = top + 'px';
+      }
+
+      function hideTooltip() {
+        activeTooltipTaskId = null;
+        tooltipEl.classList.remove('visible');
+      }
+
+      /* ================= [SECTION: NOTIFICATIONS & CHIME] ================= */
+      var firedReminders = {};
+      var bannerTimer = null;
+
+      function playChime() {
+        try {
+          var AC = window.AudioContext || window.webkitAudioContext;
+          if (!AC) return;
+          var ctx = new AC();
+          var notes = [587.33, 880];
+          notes.forEach(function (freq, idx) {
+            var osc = ctx.createOscillator();
+            var gain = ctx.createGain();
+            osc.type = 'sine';
+            osc.frequency.setValueAtTime(freq, ctx.currentTime + idx * 0.14);
+            gain.gain.setValueAtTime(0.001, ctx.currentTime + idx * 0.14);
+            gain.gain.exponentialRampToValueAtTime(0.14, ctx.currentTime + idx * 0.14 + 0.03);
+            gain.gain.exponentialRampToValueAtTime(0.0001, ctx.currentTime + idx * 0.14 + 0.36);
+            osc.connect(gain);
+            gain.connect(ctx.destination);
+            osc.start(ctx.currentTime + idx * 0.14);
+            osc.stop(ctx.currentTime + idx * 0.14 + 0.38);
+          });
+        } catch (e) {}
+      }
+
+      function showInAppReminderBanner(text) {
+        var banner = document.getElementById('reminder-banner');
+        document.getElementById('reminder-banner-text').textContent = text;
+        banner.classList.add('open');
+        if (bannerTimer) clearTimeout(bannerTimer);
+        bannerTimer = setTimeout(function () {
+          banner.classList.remove('open');
+        }, 25000);
+      }
+
+      document.getElementById('reminder-banner-close').onclick = function () {
+        document.getElementById('reminder-banner').classList.remove('open');
+      };
+
+      function checkTaskReminders() {
+        if (!state.settings.notificationsEnabled) return;
+        var now = new Date();
+        var today = toDateKey(now);
+        var nowMin = now.getHours() * 60 + now.getMinutes();
+        var fmt = state.settings.timeFormat || '12h';
+
+        state.tasks.forEach(function (t) {
+          if (t.completed || t.date !== today || t.reminderMinutes == null) return;
+          var triggerMin = t.startMin - t.reminderMinutes;
+          var key = t.id + ':' + t.date + ':' + triggerMin;
+          if (firedReminders[key]) return;
+          if (nowMin >= triggerMin && nowMin <= triggerMin + 1) {
+            firedReminders[key] = true;
+            var msg = t.title + ' — ' + fmtTime(t.startMin, fmt) +
+              (t.reminderMinutes === 0 ? ' (زمان شروع)' : ' (' + faNum(t.reminderMinutes) + ' دقیقه دیگر)');
+            playChime();
+            showInAppReminderBanner(msg);
+            if ('Notification' in window && Notification.permission === 'granted') {
+              try {
+                new Notification('یادآور زمان‌نگار', { body: msg });
+              } catch (e) {}
+            }
+          }
+        });
+      }
+      setInterval(checkTaskReminders, 15000);
+
+      /* ================= [SECTION: MULTI-LAYER LANE PACKING] ================= */
+      function computeLanes(dayTasks) {
+        if (!dayTasks.length) return { positioned: [], laneCount: 1 };
+        var sorted = dayTasks.slice().sort(function (a, b) {
+          if (a.startMin !== b.startMin) return a.startMin - b.startMin;
+          return (b.endMin - b.startMin) - (a.endMin - a.startMin);
+        });
+        var laneEnds = [];
+        var assigned = [];
+
+        sorted.forEach(function (t) {
+          var s = Math.max(0, Math.min(MINUTES_IN_DAY - 5, t.startMin));
+          var e = Math.max(s + 5, Math.min(MINUTES_IN_DAY, t.endMin));
+          var lane = -1;
+          if (typeof t.manualLane === 'number' && t.manualLane >= 0 && (laneEnds[t.manualLane] == null || laneEnds[t.manualLane] <= s)) {
+            lane = t.manualLane;
+          } else {
+            for (var i = 0; i < laneEnds.length; i++) {
+              if (laneEnds[i] <= s) { lane = i; break; }
+            }
+          }
+          if (lane === -1) lane = laneEnds.length;
+          while (laneEnds.length <= lane) laneEnds.push(0);
+          laneEnds[lane] = e;
+          assigned.push({ task: t, lane: lane, s: s, e: e });
+        });
+
+        var totalLanes = Math.max(1, laneEnds.length);
+        var positioned = assigned.map(function (item) {
+          return {
+            task: item.task,
+            lane: item.lane,
+            totalLanes: totalLanes,
+            startPct: (item.s / MINUTES_IN_DAY) * 100,
+            spanPct: ((item.e - item.s) / MINUTES_IN_DAY) * 100
+          };
+        });
+        return { positioned: positioned, laneCount: totalLanes };
+      }
+
+      /* ================= [SECTION: REPEAT & COPY HELPERS] ================= */
+      function generateRepeatedTasks(source, mode, count) {
+        var created = [];
+        var baseId = Date.now();
+        if (mode === 'tomorrow') {
+          created.push(Object.assign({}, source, {
+            id: 't-' + baseId + '-1',
+            date: addDays(source.date, 1),
+            completed: false
+          }));
+          return created;
+        }
+        if (mode === 'daily') {
+          for (var i = 1; i <= count; i++) {
+            created.push(Object.assign({}, source, {
+              id: 't-' + baseId + '-d' + i,
+              date: addDays(source.date, i),
+              completed: false
+            }));
+          }
+          return created;
+        }
+        if (mode === 'weekly') {
+          for (var w = 1; w <= count; w++) {
+            created.push(Object.assign({}, source, {
+              id: 't-' + baseId + '-w' + w,
+              date: addDays(source.date, w * 7),
+              completed: false
+            }));
+          }
+          return created;
+        }
+        if (mode === 'month') {
+          var targetMonth = getMonthKey(source.date);
+          for (var m = 1; m <= 35; m++) {
+            var nextKey = addDays(source.date, m);
+            if (getMonthKey(nextKey) !== targetMonth) break;
+            created.push(Object.assign({}, source, {
+              id: 't-' + baseId + '-m' + m,
+              date: nextKey,
+              completed: false
+            }));
+          }
+          return created;
+        }
+        return created;
+      }
+
+      /* ================= [SECTION: OPT-IN ANALYTICS] ================= */
+      function computeStats(period) {
+        var weekSet = period === 'week' ? new Set(getWeekKeys(anchorDateKey)) : null;
+        var monthK = period === 'month' ? getMonthKey(anchorDateKey) : null;
+        var catMap = new Map(state.categories.map(function (c) { return [c.id, c]; }));
+        var byCat = new Map();
+        var compMins = 0, planMins = 0, compCnt = 0, totalCnt = 0;
+
+        state.tasks.forEach(function (t) {
+          if (!t.trackInStats) return;
+          var match = period === 'day' ? t.date === anchorDateKey : period === 'week' ? weekSet.has(t.date) : getMonthKey(t.date) === monthK;
+          if (!match) return;
+          var dur = Math.max(0, t.endMin - t.startMin);
+          planMins += dur;
+          totalCnt++;
+          if (t.completed) { compMins += dur; compCnt++; }
+          var c = catMap.get(t.categoryId);
+          var cid = c ? c.id : 'other';
+          var entry = byCat.get(cid) || { id: cid, name: c ? c.name : 'سایر', color: c ? c.color : 'slate', comp: 0, plan: 0, cc: 0, tc: 0 };
+          entry.plan += dur;
+          entry.tc++;
+          if (t.completed) { entry.comp += dur; entry.cc++; }
+          byCat.set(cid, entry);
+        });
+
+        return {
+          compMins: compMins,
+          planMins: planMins,
+          compCnt: compCnt,
+          totalCnt: totalCnt,
+          cats: Array.from(byCat.values()).sort(function (a, b) { return b.comp - a.comp; })
+        };
+      }
+
+      /* ================= [SECTION: RENDERING ENGINE] ================= */
+      function el(tag, cls, text) {
+        var node = document.createElement(tag);
+        if (cls) node.className = cls;
+        if (text != null) node.textContent = text;
+        return node;
+      }
+
+      function getCat(id) {
+        return state.categories.find(function (c) { return c.id === id; });
+      }
+
+      function renderTimelineCard(dateKey, compactHeader, showBoundary) {
+        var orientation = state.settings.orientation;
+        var gran = state.settings.granularity;
+        var timeFormat = state.settings.timeFormat || '12h';
+        var zoom = Math.max(0.5, Math.min(2.5, state.settings.zoom || 1));
+        var dayTasks = state.tasks.filter(function (t) { return t.date === dateKey; });
+        var layout = computeLanes(dayTasks);
+        var catMap = new Map(state.categories.map(function (c) { return [c.id, c]; }));
+
+        var baseLen = orientation === 'horizontal'
+          ? (gran === 5 ? 2880 : gran === 15 ? 1536 : gran === 30 ? 1248 : 1008)
+          : (gran === 5 ? 2880 : gran === 15 ? 1536 : gran === 30 ? 1152 : 960);
+        var trackLen = Math.round(baseLen * zoom);
+
+        var card = el('div', 'card');
+
+        if (compactHeader) {
+          var pDate = fmtPersianDate(dateKey);
+          var ch = el('div', 'section-head');
+          var title = el('span', '', pDate.full + (dateKey === toDateKey(new Date()) ? ' · امروز' : ''));
+          title.style.fontWeight = '600';
+          title.style.fontSize = '13px';
+          ch.appendChild(title);
+          ch.appendChild(el('span', 'tabular', faNum(dayTasks.length) + ' تسک'));
+          card.appendChild(ch);
+        }
+
+        // Top Bar: Zoom Controls + Mobile Touch Drag Lock Toggle
+        var topStrip = el('div', 'timeline-top-strip');
+        var zoomGrp = el('div', 'zoom-group');
+        var zLbl = el('span', '', 'بزرگنمایی:');
+        zLbl.style.fontSize = '11px';
+        zLbl.style.color = 'var(--text-muted)';
+        zoomGrp.appendChild(zLbl);
+
+        var zOut = el('button', 'zoom-btn', '−');
+        zOut.type = 'button';
+        zOut.setAttribute('aria-label', 'کوچک‌نمایی خط زمان');
+        zOut.onclick = function () {
+          state.settings.zoom = Math.max(0.5, Number((zoom - 0.25).toFixed(2)));
+          saveState();
+          renderAll();
+        };
+
+        var zPct = el('button', 'zoom-btn mono-num', Math.round(zoom * 100) + '%');
+        zPct.type = 'button';
+        zPct.setAttribute('aria-label', 'بازنشانی بزرگنمایی');
+        zPct.onclick = function () {
+          state.settings.zoom = 1;
+          saveState();
+          renderAll();
+        };
+
+        var zIn = el('button', 'zoom-btn', '+');
+        zIn.type = 'button';
+        zIn.setAttribute('aria-label', 'بزرگ‌نمایی خط زمان');
+        zIn.onclick = function () {
+          state.settings.zoom = Math.min(2.5, Number((zoom + 0.25).toFixed(2)));
+          saveState();
+          renderAll();
+        };
+
+        zoomGrp.appendChild(zOut);
+        zoomGrp.appendChild(zPct);
+        zoomGrp.appendChild(zIn);
+        topStrip.appendChild(zoomGrp);
+
+        var lockBtn = el(
+          'button',
+          'touch-lock-btn' + (touchLock ? ' locked' : ''),
+          touchLock ? '🔒 کشیدن لمسی: قفل (بدون اسکرول)' : '🔓 کشیدن لمسی: نگه‌داشتن یا قفل'
+        );
+        lockBtn.type = 'button';
+        lockBtn.setAttribute('aria-pressed', touchLock ? 'true' : 'false');
+        lockBtn.onclick = function () {
+          touchLock = !touchLock;
+          renderAll();
+        };
+        topStrip.appendChild(lockBtn);
+        card.appendChild(topStrip);
+
+        var scrollBox = el('div', 'timeline-scroll' + (orientation === 'vertical' ? ' vertical-mode' : ''));
+        scrollBox.dir = 'ltr';
+        scrollBox.dataset.scrollKey = dateKey;
+
+        // Trackpad Pinch / Ctrl+Wheel Zoom anchored smoothly around cursor
+        scrollBox.addEventListener('wheel', function (e) {
+          if (!e.ctrlKey && !e.metaKey) return;
+          e.preventDefault();
+          var factor = e.deltaY < 0 ? 1.12 : 0.89;
+          var nextZoom = Math.max(0.5, Math.min(2.5, Number((zoom * factor).toFixed(2))));
+          if (nextZoom === zoom) return;
+          var rect = scrollBox.getBoundingClientRect();
+          var ratio = nextZoom / zoom;
+          if (orientation === 'horizontal') {
+            var px = e.clientX - rect.left;
+            var cx = scrollBox.scrollLeft + px;
+            state.settings.zoom = nextZoom;
+            saveState();
+            renderAll();
+            var fresh = document.querySelector('[data-scroll-key="' + dateKey + '"]');
+            if (fresh) fresh.scrollLeft = Math.max(0, cx * ratio - px);
+          } else {
+            var py = e.clientY - rect.top;
+            var cy = scrollBox.scrollTop + py;
+            state.settings.zoom = nextZoom;
+            saveState();
+            renderAll();
+            var freshV = document.querySelector('[data-scroll-key="' + dateKey + '"]');
+            if (freshV) freshV.scrollTop = Math.max(0, cy * ratio - py);
+          }
+        }, { passive: false });
+
+        var ticks = [];
+        for (var m = 0; m <= MINUTES_IN_DAY; m += gran) {
+          ticks.push({ m: m, isHour: m % 60 === 0, isQuarter: m % 15 === 0 });
+        }
+
+        var isToday = dateKey === toDateKey(new Date());
+        var now = new Date();
+        var nowPct = ((now.getHours() * 60 + now.getMinutes()) / MINUTES_IN_DAY) * 100;
+
+        var effectiveLanes = layout.laneCount + 1;
+
+        var track = el('div', 'track-canvas' + (touchLock ? ' touch-dragging' : ''));
+        track.dataset.date = dateKey;
+
+        function posToMin(clientX, clientY) {
+          var rect = track.getBoundingClientRect();
+          var ratio = orientation === 'horizontal'
+            ? (clientX - rect.left) / rect.width
+            : (clientY - rect.top) / rect.height;
+          return snapMin(Math.max(0, Math.min(1, ratio)) * MINUTES_IN_DAY, 5);
+        }
+
+        function posToLane(clientX, clientY) {
+          var rect = track.getBoundingClientRect();
+          if (orientation === 'horizontal') {
+            var relY = Math.max(0, clientY - rect.top);
+            return Math.max(0, Math.min(effectiveLanes - 1, Math.floor(relY / 56)));
+          }
+          var cols = Math.max(2, effectiveLanes);
+          var relX = Math.max(0, Math.min(rect.width - 1, clientX - rect.left));
+          return Math.max(0, Math.min(cols - 1, Math.floor((relX / rect.width) * cols)));
+        }
+
+        var drag = null;
+        var ghostEl = null;
+        var holdTimer = null;
+        var rafScrollId = 0;
+        var lastPtr = { x: 0, y: 0 };
+
+        function clearHoldTimer() {
+          if (holdTimer) { clearTimeout(holdTimer); holdTimer = null; }
+        }
+
+        function stopAutoScroll() {
+          if (rafScrollId) { cancelAnimationFrame(rafScrollId); rafScrollId = 0; }
+        }
+
+        function updateGhost(s, e, lane, cancelled) {
+          if (!ghostEl) {
+            ghostEl = el('div', 'ghost-bar');
+            track.appendChild(ghostEl);
+          }
+          var safeLane = typeof lane === 'number' ? lane : 0;
+          var sPct = (s / MINUTES_IN_DAY) * 100;
+          var spanPct = ((e - s) / MINUTES_IN_DAY) * 100;
+          if (orientation === 'horizontal') {
+            ghostEl.style.left = sPct + '%';
+            ghostEl.style.width = spanPct + '%';
+            ghostEl.style.top = (safeLane * 56 + 6) + 'px';
+            ghostEl.style.height = '44px';
+            ghostEl.style.right = 'auto';
+          } else {
+            var vCols = Math.max(2, effectiveLanes);
+            ghostEl.style.top = sPct + '%';
+            ghostEl.style.height = spanPct + '%';
+            ghostEl.style.left = (Math.min(vCols - 1, safeLane) / vCols) * 100 + '%';
+            ghostEl.style.width = 'calc(' + (100 / vCols) + '% - 4px)';
+            ghostEl.style.marginLeft = '2px';
+            ghostEl.style.right = 'auto';
+          }
+          ghostEl.classList.toggle('cancelled', !!cancelled);
+          ghostEl.dir = 'ltr';
+          // Compact English duration ONLY (no start/end range, no Persian text)
+          ghostEl.textContent = cancelled ? '×' : fmtDurCompact(e - s);
+        }
+
+        function applyDragMove(clientX, clientY) {
+          if (!drag || !drag.active) return;
+          var cur = posToMin(clientX, clientY);
+          var dist = Math.hypot(clientX - drag.sx, clientY - drag.sy);
+          if (drag.mode === 'create') {
+            drag.curr = cur;
+            drag.lane = posToLane(clientX, clientY);
+            drag.maxDist = Math.max(drag.maxDist || 0, dist);
+            var s = Math.min(drag.anchor, cur);
+            var rawEnd = Math.max(drag.anchor, cur);
+            var cancelled = drag.maxDist >= 10 && rawEnd - s < 5;
+            var e = Math.max(s + 5, rawEnd);
+            updateGhost(s, e, drag.lane, cancelled);
+            return;
+          }
+          if (dist < 4 && !drag.moved) return;
+          if (!drag.moved) {
+            pushUndo();
+          }
+          drag.moved = true;
+          hideTooltip();
+
+          var t = state.tasks.find(function (x) { return x.id === drag.id; });
+          if (!t) return;
+          if (drag.mode === 'move') {
+            var dur = drag.initEnd - drag.initStart;
+            var ns = snapMin(cur - drag.offset, 5, 0, MINUTES_IN_DAY - dur);
+            t.startMin = ns;
+            t.endMin = ns + dur;
+            t.manualLane = posToLane(clientX, clientY);
+          } else if (drag.mode === 'resize-start') {
+            t.startMin = Math.min(drag.initEnd - 5, snapMin(cur, 5, 0, MINUTES_IN_DAY - 5));
+          } else if (drag.mode === 'resize-end') {
+            t.endMin = Math.max(drag.initStart + 5, snapMin(cur, 5, 5, MINUTES_IN_DAY));
+          }
+
+          var barEl = track.querySelector('[data-task-id="' + t.id + '"]');
+          if (barEl) {
+            if (orientation === 'horizontal') {
+              barEl.style.left = (t.startMin / MINUTES_IN_DAY) * 100 + '%';
+              barEl.style.width = 'max(24px, ' + ((t.endMin - t.startMin) / MINUTES_IN_DAY) * 100 + '%)';
+              if (typeof t.manualLane === 'number') {
+                barEl.style.top = (t.manualLane * 56 + 6) + 'px';
+              }
+            } else {
+              barEl.style.top = (t.startMin / MINUTES_IN_DAY) * 100 + '%';
+              barEl.style.height = 'max(22px, ' + ((t.endMin - t.startMin) / MINUTES_IN_DAY) * 100 + '%)';
+              if (typeof t.manualLane === 'number') {
+                var cols = Math.max(2, layout.laneCount);
+                barEl.style.left = (Math.min(cols - 1, t.manualLane) / cols) * 100 + '%';
+                barEl.style.width = 'calc(' + (100 / cols) + '% - 4px)';
+              }
+            }
+          }
+        }
+
+        function startAutoScroll() {
+          stopAutoScroll();
+          function step() {
+            if (!drag || !drag.active) { rafScrollId = 0; return; }
+            var rect = scrollBox.getBoundingClientRect();
+            var edge = 52;
+            var speed = 14;
+            var didScroll = false;
+            if (orientation === 'horizontal') {
+              if (lastPtr.x > rect.right - edge && scrollBox.scrollLeft < scrollBox.scrollWidth - scrollBox.clientWidth) {
+                scrollBox.scrollLeft += speed;
+                didScroll = true;
+              } else if (lastPtr.x < rect.left + edge && scrollBox.scrollLeft > 0) {
+                scrollBox.scrollLeft -= speed;
+                didScroll = true;
+              }
+            } else {
+              if (lastPtr.y > rect.bottom - edge && scrollBox.scrollTop < scrollBox.scrollHeight - scrollBox.clientHeight) {
+                scrollBox.scrollTop += speed;
+                didScroll = true;
+              } else if (lastPtr.y < rect.top + edge && scrollBox.scrollTop > 0) {
+                scrollBox.scrollTop -= speed;
+                didScroll = true;
+              }
+            }
+            if (didScroll) applyDragMove(lastPtr.x, lastPtr.y);
+            rafScrollId = requestAnimationFrame(step);
+          }
+          rafScrollId = requestAnimationFrame(step);
+        }
+
+        function beginDrag(pointerId, cfg) {
+          drag = cfg;
+          drag.active = true;
+          track.classList.add('touch-dragging');
+          if (pointerId != null) {
+            try { track.setPointerCapture(pointerId); } catch (e) {}
+          }
+          if (drag.mode === 'create') {
+            updateGhost(drag.anchor, drag.curr, drag.lane, false);
+          }
+          startAutoScroll();
+        }
+
+        // Native non-passive touch listeners so Android Brave respects long-press / touchLock without scroll hijacking
+        var touchHold = { timer: null, sx: 0, sy: 0, active: false };
+        track.addEventListener('touchstart', function (ev) {
+          if (ev.touches.length !== 1) return;
+          var touch = ev.touches[0];
+          lastPtr.x = touch.clientX;
+          lastPtr.y = touch.clientY;
+          var barNode = ev.target && ev.target.closest ? ev.target.closest('.task-bar') : null;
+          var tid = barNode ? barNode.dataset.taskId : null;
+
+          if (touchLock) {
+            touchHold.active = true;
+            if (tid) {
+              var lt = state.tasks.find(function (x) { return x.id === tid; });
+              if (lt) {
+                var lpm = posToMin(touch.clientX, touch.clientY);
+                beginDrag(null, {
+                  mode: 'move',
+                  id: lt.id,
+                  initStart: lt.startMin,
+                  initEnd: lt.endMin,
+                  offset: lpm - lt.startMin,
+                  sx: touch.clientX,
+                  sy: touch.clientY,
+                  moved: false,
+                  isTouch: true
+                });
+                barNode.classList.add('dragging');
+              }
+            } else {
+              var la = posToMin(touch.clientX, touch.clientY);
+              beginDrag(null, {
+                mode: 'create',
+                anchor: la,
+                curr: Math.min(MINUTES_IN_DAY, la + Math.max(15, gran)),
+                lane: posToLane(touch.clientX, touch.clientY),
+                maxDist: 0,
+                sx: touch.clientX,
+                sy: touch.clientY,
+                isTouch: true
+              });
+            }
+            return;
+          }
+
+          if (touchHold.timer) { clearTimeout(touchHold.timer); touchHold.timer = null; }
+          touchHold.sx = touch.clientX;
+          touchHold.sy = touch.clientY;
+          touchHold.active = false;
+          touchHold.timer = setTimeout(function () {
+            touchHold.active = true;
+            if (navigator.vibrate) { try { navigator.vibrate(20); } catch (e) {} }
+            if (!drag) {
+              if (tid) {
+                var ht = state.tasks.find(function (x) { return x.id === tid; });
+                if (ht) {
+                  var hpm = posToMin(lastPtr.x, lastPtr.y);
+                  beginDrag(null, {
+                    mode: 'move',
+                    id: ht.id,
+                    initStart: ht.startMin,
+                    initEnd: ht.endMin,
+                    offset: hpm - ht.startMin,
+                    sx: lastPtr.x,
+                    sy: lastPtr.y,
+                    moved: false,
+                    isTouch: true
+                  });
+                  if (barNode) barNode.classList.add('dragging');
+                }
+              } else {
+                var ha = posToMin(lastPtr.x, lastPtr.y);
+                beginDrag(null, {
+                  mode: 'create',
+                  anchor: ha,
+                  curr: Math.min(MINUTES_IN_DAY, ha + Math.max(15, gran)),
+                  lane: posToLane(lastPtr.x, lastPtr.y),
+                  maxDist: 0,
+                  sx: lastPtr.x,
+                  sy: lastPtr.y,
+                  isTouch: true
+                });
+              }
+            }
+          }, 210);
+        }, { passive: true });
+
+        track.addEventListener('touchmove', function (ev) {
+          if (ev.touches.length !== 1) return;
+          var touch = ev.touches[0];
+          lastPtr.x = touch.clientX;
+          lastPtr.y = touch.clientY;
+          if (touchLock || touchHold.active || (drag && drag.active)) {
+            ev.preventDefault();
+            applyDragMove(touch.clientX, touch.clientY);
+            return;
+          }
+          if (Math.hypot(touch.clientX - touchHold.sx, touch.clientY - touchHold.sy) > 14) {
+            if (touchHold.timer) { clearTimeout(touchHold.timer); touchHold.timer = null; }
+          }
+        }, { passive: false });
+
+        function endNativeTouch(ev) {
+          if (touchHold.timer) { clearTimeout(touchHold.timer); touchHold.timer = null; }
+          var wasActive = touchHold.active;
+          touchHold.active = false;
+          if (wasActive && drag) {
+            var chg = ev.changedTouches && ev.changedTouches[0];
+            finishDrag(null, chg ? chg.clientX : lastPtr.x, chg ? chg.clientY : lastPtr.y);
+          }
+        }
+        track.addEventListener('touchend', endNativeTouch, { passive: true });
+        track.addEventListener('touchcancel', endNativeTouch, { passive: true });
+
+        track.addEventListener('pointerdown', function (ev) {
+          if (ev.pointerType === 'touch') return;
+          if (ev.button !== 0 && ev.pointerType === 'mouse') return;
+          if (ev.target.closest('.task-bar')) return;
+          lastPtr.x = ev.clientX;
+          lastPtr.y = ev.clientY;
+          var anchor = posToMin(ev.clientX, ev.clientY);
+          beginDrag(ev.pointerId, {
+            mode: 'create',
+            anchor: anchor,
+            curr: Math.min(MINUTES_IN_DAY, anchor + Math.max(15, gran)),
+            lane: posToLane(ev.clientX, ev.clientY),
+            maxDist: 0,
+            sx: ev.clientX,
+            sy: ev.clientY,
+            isTouch: false
+          });
+        });
+
+        track.addEventListener('pointermove', function (ev) {
+          if (ev.pointerType === 'touch') return;
+          lastPtr.x = ev.clientX;
+          lastPtr.y = ev.clientY;
+          if (!drag || !drag.active) return;
+          applyDragMove(ev.clientX, ev.clientY);
+        });
+
+        function finishDrag(pointerId, clientX, clientY) {
+          clearHoldTimer();
+          stopAutoScroll();
+          if (!drag) return;
+          if (!touchLock) track.classList.remove('touch-dragging');
+          if (pointerId != null && track.hasPointerCapture && track.hasPointerCapture(pointerId)) {
+            track.releasePointerCapture(pointerId);
+          }
+          if (ghostEl) { ghostEl.remove(); ghostEl = null; }
+
+          if (drag.mode === 'create') {
+            var dist = Math.hypot(clientX - drag.sx, clientY - drag.sy);
+            var maxDist = Math.max(drag.maxDist || 0, dist);
+            var anchorMin = drag.anchor;
+            var s = Math.min(anchorMin, drag.curr);
+            var e = Math.max(anchorMin, drag.curr);
+            var cancelledByReturn = maxDist >= 10 && e - s < 5;
+            var chosenLane = typeof drag.lane === 'number' ? drag.lane : 0;
+            drag = null;
+            if (cancelledByReturn) return;
+            if (maxDist < 6) {
+              s = anchorMin;
+              e = Math.min(MINUTES_IN_DAY, s + Math.max(30, gran));
+            } else if (e - s < 5) {
+              e = Math.min(MINUTES_IN_DAY, s + 15);
+            }
+            openTaskModal(null, dateKey, s, e, chosenLane > 0 ? chosenLane : undefined);
+            return;
+          }
+
+          if (drag.moved) {
+            suppressClick = true;
+            setTimeout(function () { suppressClick = false; }, 90);
+            saveState();
+            renderAll();
+          }
+          drag = null;
+        }
+
+        track.addEventListener('pointerup', function (ev) {
+          if (ev.pointerType === 'touch') return;
+          finishDrag(ev.pointerId, ev.clientX, ev.clientY);
+        });
+        track.addEventListener('pointercancel', function () {
+          clearHoldTimer();
+          stopAutoScroll();
+          if (!touchLock) track.classList.remove('touch-dragging');
+          if (ghostEl) { ghostEl.remove(); ghostEl = null; }
+          drag = null;
+        });
+
+        if (orientation === 'horizontal') {
+          var row = el('div', 'h-timeline-row');
+          row.style.minWidth = (trackLen + (showBoundary ? 128 : 0)) + 'px';
+
+          if (showBoundary) {
+            var prevBtn = el('button', 'boundary-btn-h', '◀ روز قبل');
+            prevBtn.type = 'button';
+            prevBtn.onclick = function () { anchorDateKey = addDays(anchorDateKey, -1); renderAll(); };
+            row.appendChild(prevBtn);
+          }
+
+          var centerCol = el('div', '');
+          centerCol.style.width = trackLen + 'px';
+          centerCol.style.display = 'flex';
+          centerCol.style.flexDirection = 'column';
+
+          var ruler = el('div', 'h-ruler');
+          ticks.filter(function (t) { return t.isHour; }).forEach(function (t) {
+            var lbl = el('span', 'h-ruler-label mono-num' + (t.m === 0 ? ' at-start' : t.m === MINUTES_IN_DAY ? ' at-end' : ''), fmtAxisHour(t.m, timeFormat));
+            lbl.style.left = (t.m / MINUTES_IN_DAY) * 100 + '%';
+            ruler.appendChild(lbl);
+          });
+          centerCol.appendChild(ruler);
+
+          track.style.height = Math.max(132, effectiveLanes * 56 + 18) + 'px';
+
+          ticks.forEach(function (t) {
+            if (t.m === 0 || t.m === MINUTES_IN_DAY) return;
+            var line = el('div', 'grid-line-h' + (t.isHour ? ' hour' : t.isQuarter ? ' quarter' : ''));
+            line.style.left = (t.m / MINUTES_IN_DAY) * 100 + '%';
+            track.appendChild(line);
+          });
+
+          for (var l = 0; l < effectiveLanes; l++) {
+            var ld = el('div', 'lane-divider');
+            ld.style.top = l * 56 + 'px';
+            ld.style.height = '56px';
+            track.appendChild(ld);
+          }
+
+          if (isToday) {
+            var nowLine = el('div', 'now-indicator-h');
+            nowLine.style.left = nowPct + '%';
+            track.appendChild(nowLine);
+          }
+
+          centerCol.appendChild(track);
+          row.appendChild(centerCol);
+
+          if (showBoundary) {
+            var nextBtn = el('button', 'boundary-btn-h end-btn', 'روز بعد ▶');
+            nextBtn.type = 'button';
+            nextBtn.onclick = function () { anchorDateKey = addDays(anchorDateKey, 1); renderAll(); };
+            row.appendChild(nextBtn);
+          }
+
+          scrollBox.appendChild(row);
+        } else {
+          // VERTICAL ORIENTATION
+          if (showBoundary) {
+            var vPrev = el('button', 'boundary-btn-v', '▲ روز قبل (' + fmtAxisHour(0, timeFormat) + ')');
+            vPrev.type = 'button';
+            vPrev.onclick = function () { anchorDateKey = addDays(anchorDateKey, -1); renderAll(); };
+            scrollBox.appendChild(vPrev);
+          }
+
+          var vBody = el('div', 'v-body');
+          vBody.style.height = trackLen + 'px';
+
+          var axis = el('div', 'v-axis');
+          ticks.filter(function (t) { return t.isHour; }).forEach(function (t) {
+            var lbl = el('span', 'v-axis-label mono-num' + (t.m === 0 ? ' at-start' : t.m === MINUTES_IN_DAY ? ' at-end' : ''), fmtAxisHour(t.m, timeFormat));
+            lbl.style.top = (t.m / MINUTES_IN_DAY) * 100 + '%';
+            axis.appendChild(lbl);
+          });
+          vBody.appendChild(axis);
+
+          track.style.flex = '1';
+          ticks.forEach(function (t) {
+            if (t.m === 0 || t.m === MINUTES_IN_DAY) return;
+            var line = el('div', 'grid-line-v' + (t.isHour ? ' hour' : t.isQuarter ? ' quarter' : ''));
+            line.style.top = (t.m / MINUTES_IN_DAY) * 100 + '%';
+            track.appendChild(line);
+          });
+
+          var vCols = Math.max(2, effectiveLanes);
+          for (var vc = 0; vc < vCols; vc++) {
+            var vld = el('div', 'lane-divider-v');
+            vld.style.left = (vc / vCols) * 100 + '%';
+            vld.style.width = (100 / vCols) + '%';
+            track.appendChild(vld);
+          }
+
+          if (isToday) {
+            var vNow = el('div', 'now-indicator-v');
+            vNow.style.top = nowPct + '%';
+            track.appendChild(vNow);
+          }
+
+          vBody.appendChild(track);
+          scrollBox.appendChild(vBody);
+
+          if (showBoundary) {
+            var vNext = el('button', 'boundary-btn-v end-btn', '▼ روز بعد (' + fmtAxisHour(0, timeFormat) + ')');
+            vNext.type = 'button';
+            vNext.onclick = function () { anchorDateKey = addDays(anchorDateKey, 1); renderAll(); };
+            scrollBox.appendChild(vNext);
+          }
+        }
+
+        // Render Task Bars
+        layout.positioned.forEach(function (pos) {
+          var t = pos.task;
+          var cat = catMap.get(t.categoryId);
+          var colorId = t.colorOverride || (cat ? cat.color : 'blue');
+          var dur = Math.max(5, t.endMin - t.startMin);
+
+          var bar = el('div', 'task-bar c-' + colorId + (t.completed ? ' completed' : '') + (orientation === 'vertical' && dur >= 35 ? ' vertical-tall' : ''));
+          bar.dataset.taskId = t.id;
+          bar.title = t.title + ' — ' + fmtTime(t.startMin, timeFormat) + ' تا ' + fmtTime(t.endMin, timeFormat, true) + ' (' + fmtDurCompact(dur) + ')';
+
+          if (orientation === 'horizontal') {
+            bar.style.left = pos.startPct + '%';
+            bar.style.width = 'max(24px, ' + pos.spanPct + '%)';
+            bar.style.top = (pos.lane * 56 + 6) + 'px';
+            bar.style.height = '44px';
+          } else {
+            bar.style.top = pos.startPct + '%';
+            bar.style.height = 'max(22px, ' + pos.spanPct + '%)';
+            bar.style.left = (pos.lane / pos.totalLanes) * 100 + '%';
+            bar.style.width = 'calc(' + (100 / pos.totalLanes) + '% - 4px)';
+            bar.style.marginLeft = '2px';
+          }
+
+          // Hover Tooltip (Mouse)
+          bar.addEventListener('mouseenter', function (ev) {
+            if (!drag) showTooltip(t, cat, ev.clientX, ev.clientY);
+          });
+          bar.addEventListener('mousemove', function (ev) {
+            if (!drag && activeTooltipTaskId === t.id) positionTooltip(ev.clientX, ev.clientY);
+          });
+          bar.addEventListener('mouseleave', function () {
+            if (activeTooltipTaskId === t.id) hideTooltip();
+          });
+
+          var inner = el('div', 'task-bar-inner');
+          inner.dir = 'rtl';
+
+          var chk = el('button', 'chk-btn', t.completed ? '✓' : '');
+          chk.type = 'button';
+          chk.setAttribute('aria-label', 'تکمیل ' + t.title);
+          if (t.completed) {
+            chk.style.background = '#ffffff';
+            chk.style.borderColor = '#ffffff';
+            chk.style.color = '#0f172a';
+          }
+          chk.onclick = function (e) {
+            e.stopPropagation();
+            pushUndo();
+            t.completed = !t.completed;
+            saveState();
+            renderAll();
+          };
+
+          var titleBtn = el('button', 'task-title-btn');
+          titleBtn.type = 'button';
+          titleBtn.appendChild(el('span', 'task-title-text', t.title));
+          if (dur >= 55) {
+            var dSpan = el('span', 'task-dur mono-num', fmtDurCompact(dur));
+            dSpan.dir = 'ltr';
+            titleBtn.appendChild(dSpan);
+          }
+          titleBtn.onclick = function (e) {
+            e.stopPropagation();
+            if (suppressClick) return;
+            hideTooltip();
+            openActionModal(t);
+          };
+
+          inner.appendChild(chk);
+          inner.appendChild(titleBtn);
+          bar.appendChild(inner);
+
+          var hStart = el('div', orientation === 'horizontal' ? 'resize-handle-h-start' : 'resize-handle-v-start');
+          var hEnd = el('div', orientation === 'horizontal' ? 'resize-handle-h-end' : 'resize-handle-v-end');
+
+          hStart.addEventListener('pointerdown', function (ev) {
+            if (ev.pointerType === 'touch') return;
+            ev.stopPropagation();
+            lastPtr.x = ev.clientX; lastPtr.y = ev.clientY;
+            beginDrag(ev.pointerId, { mode: 'resize-start', id: t.id, initStart: t.startMin, initEnd: t.endMin, sx: ev.clientX, sy: ev.clientY, moved: false });
+            bar.classList.add('dragging');
+          });
+          hEnd.addEventListener('pointerdown', function (ev) {
+            if (ev.pointerType === 'touch') return;
+            ev.stopPropagation();
+            lastPtr.x = ev.clientX; lastPtr.y = ev.clientY;
+            beginDrag(ev.pointerId, { mode: 'resize-end', id: t.id, initStart: t.startMin, initEnd: t.endMin, sx: ev.clientX, sy: ev.clientY, moved: false });
+            bar.classList.add('dragging');
+          });
+
+          bar.addEventListener('pointerdown', function (ev) {
+            if (ev.pointerType === 'touch') return;
+            if (ev.button !== 0 && ev.pointerType === 'mouse') return;
+            if (ev.target.closest('.chk-btn')) return;
+            lastPtr.x = ev.clientX; lastPtr.y = ev.clientY;
+            var pm = posToMin(ev.clientX, ev.clientY);
+            beginDrag(ev.pointerId, { mode: 'move', id: t.id, initStart: t.startMin, initEnd: t.endMin, offset: pm - t.startMin, sx: ev.clientX, sy: ev.clientY, moved: false });
+            bar.classList.add('dragging');
+          });
+
+          bar.appendChild(hStart);
+          bar.appendChild(hEnd);
+          track.appendChild(bar);
+        });
+
+        card.appendChild(scrollBox);
+        return card;
+      }
+
+      function renderDayListCard(dateKey) {
+        var timeFormat = state.settings.timeFormat || '12h';
+        var card = el('div', 'card');
+        var head = el('div', 'section-head');
+        head.appendChild(el('h2', 'section-title', 'فهرست تسک‌های این روز'));
+        var addBtn = el('button', '', '+ افزودن تسک');
+        addBtn.style.color = 'var(--accent)';
+        addBtn.style.fontSize = '12px';
+        addBtn.style.fontWeight = '600';
+        addBtn.onclick = function () { openTaskModal(null, dateKey, 540, 600); };
+        head.appendChild(addBtn);
+        card.appendChild(head);
+
+        var dayTasks = state.tasks.filter(function (t) { return t.date === dateKey; }).sort(function (a, b) { return a.startMin - b.startMin; });
+        if (!dayTasks.length) {
+          var empty = el('div', '', 'هنوز تسکی برای این روز ثبت نشده است. روی خط زمان بکشید یا دکمه بالا را بزنید.');
+          empty.style.padding = '24px';
+          empty.style.textAlign = 'center';
+          empty.style.fontSize = '12px';
+          empty.style.color = 'var(--text-muted)';
+          card.appendChild(empty);
+          return card;
+        }
+
+        var ul = el('ul', 'task-list');
+        dayTasks.forEach(function (t) {
+          var cat = getCat(t.categoryId);
+          var color = t.colorOverride || (cat ? cat.color : 'blue');
+          var li = el('li', 'task-list-item');
+
+          var left = el('div', '');
+          left.style.display = 'flex';
+          left.style.alignItems = 'center';
+          left.style.gap = '8px';
+
+          var chk = el('button', 'chk-btn', t.completed ? '✓' : '');
+          chk.type = 'button';
+          if (t.completed) { chk.className += ' dot-' + color; chk.style.borderColor = 'transparent'; chk.style.color = '#ffffff'; }
+          chk.onclick = function () { pushUndo(); t.completed = !t.completed; saveState(); renderAll(); };
+
+          left.appendChild(chk);
+          left.appendChild(el('span', 'dot dot-' + color));
+
+          var tBtn = el('button', '', t.title);
+          tBtn.style.fontWeight = '600';
+          tBtn.style.fontSize = '13px';
+          if (t.completed) { tBtn.style.textDecoration = 'line-through'; tBtn.style.opacity = '0.6'; }
+          tBtn.onclick = function () { openActionModal(t); };
+          left.appendChild(tBtn);
+
+          var right = el('div', '');
+          right.style.display = 'flex';
+          right.style.alignItems = 'center';
+          right.style.gap = '8px';
+          right.style.fontSize = '12px';
+          right.style.color = 'var(--text-muted)';
+
+          var meta = (cat ? cat.name : 'سایر') + (t.trackInStats ? ' · در گزارش' : '') + ' · ' + fmtDurFa(t.endMin - t.startMin);
+          right.appendChild(el('span', '', meta));
+          var timeSpan = el('span', 'mono-num', fmtTime(t.startMin, timeFormat) + ' – ' + fmtTime(t.endMin, timeFormat, true));
+          timeSpan.dir = 'ltr';
+          right.appendChild(timeSpan);
+
+          li.appendChild(left);
+          li.appendChild(right);
+          ul.appendChild(li);
+        });
+        card.appendChild(ul);
+        return card;
+      }
+
+      function renderWorkspace() {
+        var ws = document.getElementById('workspace');
+        ws.innerHTML = '';
+        var mode = state.settings.viewMode;
+        var timeFormat = state.settings.timeFormat || '12h';
+
+        if (mode === 'day') {
+          var dayTasks = state.tasks.filter(function (t) { return t.date === anchorDateKey; });
+          var hint = el('div', 'hint-row');
+          hint.appendChild(el('span', '', 'برای ساخت تسک روی خط زمان بکشید · برای جابه‌جایی افقی/عمودی بین لایه‌ها، نوار را بکشید'));
+          hint.appendChild(el('span', 'tabular', faNum(dayTasks.length) + ' تسک در این روز'));
+          ws.appendChild(hint);
+          ws.appendChild(renderTimelineCard(anchorDateKey, false, true));
+          ws.appendChild(renderDayListCard(anchorDateKey));
+        } else if (mode === 'stacked') {
+          var top = el('div', 'hint-row');
+          top.appendChild(el('span', '', 'نمایش ' + faNum(state.settings.stackedCount) + ' روز متوالی زیر هم'));
+          var seg = el('div', 'segmented');
+          [3, 5, 7].forEach(function (cnt) {
+            var b = el('button', 'seg-btn' + (state.settings.stackedCount === cnt ? ' active' : ''), faNum(cnt) + ' روز');
+            b.onclick = function () { state.settings.stackedCount = cnt; saveState(); renderAll(); };
+            seg.appendChild(b);
+          });
+          top.appendChild(seg);
+          ws.appendChild(top);
+
+          for (var i = 0; i < state.settings.stackedCount; i++) {
+            ws.appendChild(renderTimelineCard(addDays(anchorDateKey, i), true, false));
+          }
+        } else if (mode === 'week') {
+          var card = el('div', 'card');
+          var scroller = el('div', 'timeline-scroll');
+          scroller.dataset.scrollKey = 'week-grid';
+          var wrap = el('div', '');
+          wrap.style.minWidth = '1020px';
+
+          var rulerRow = el('div', 'week-row');
+          rulerRow.style.background = 'var(--bg-subtle)';
+          var corner = el('div', 'week-day-btn', 'روزهای هفته');
+          corner.style.fontWeight = '700';
+          corner.style.fontSize = '12px';
+          rulerRow.appendChild(corner);
+
+          var rTrack = el('div', '');
+          rTrack.style.flex = '1';
+          rTrack.style.height = '34px';
+          rTrack.style.position = 'relative';
+          rTrack.dir = 'ltr';
+          for (var h = 0; h <= 24; h += 2) {
+            var lbl = el('span', 'h-ruler-label mono-num' + (h === 0 ? ' at-start' : h === 24 ? ' at-end' : ''), fmtAxisHour(h * 60, timeFormat));
+            lbl.style.left = (h / 24) * 100 + '%';
+            rTrack.appendChild(lbl);
+          }
+          rulerRow.appendChild(rTrack);
+          wrap.appendChild(rulerRow);
+
+          var weekKeys = getWeekKeys(anchorDateKey);
+          weekKeys.forEach(function (dk) {
+            var dTasks = state.tasks.filter(function (t) { return t.date === dk; });
+            var layout = computeLanes(dTasks);
+            var row = el('div', 'week-row');
+            var pd = fmtPersianDate(dk);
+            var dayBtn = el('button', 'week-day-btn');
+            dayBtn.type = 'button';
+            var wName = el('span', '', pd.weekday);
+            wName.style.fontWeight = '700';
+            wName.style.fontSize = '12px';
+            if (dk === toDateKey(new Date())) wName.style.color = 'var(--accent)';
+            dayBtn.appendChild(wName);
+            var sName = el('span', '', pd.short);
+            sName.style.fontSize = '11px';
+            sName.style.color = 'var(--text-muted)';
+            dayBtn.appendChild(sName);
+            dayBtn.onclick = function () { anchorDateKey = dk; state.settings.viewMode = 'day'; saveState(); renderAll(); };
+            row.appendChild(dayBtn);
+
+            var strip = el('div', '');
+            strip.style.flex = '1';
+            strip.style.position = 'relative';
+            strip.style.height = Math.max(54, layout.laneCount * 38 + 10) + 'px';
+            strip.dir = 'ltr';
+
+            layout.positioned.forEach(function (pos) {
+              var t = pos.task;
+              var cat = getCat(t.categoryId);
+              var color = t.colorOverride || (cat ? cat.color : 'blue');
+              var bar = el('div', 'task-bar c-' + color + (t.completed ? ' completed' : ''));
+              bar.style.left = pos.startPct + '%';
+              bar.style.width = 'max(20px, ' + pos.spanPct + '%)';
+              bar.style.top = (pos.lane * 38 + 5) + 'px';
+              bar.style.height = '30px';
+              bar.title = t.title + ' (' + fmtTime(t.startMin, timeFormat) + ' – ' + fmtTime(t.endMin, timeFormat, true) + ')';
+              var inner = el('div', 'task-bar-inner');
+              inner.dir = 'rtl';
+              var tb = el('button', 'task-title-btn');
+              tb.appendChild(el('span', 'task-title-text', t.title));
+              tb.appendChild(el('span', 'task-dur mono-num', fmtDurCompact(t.endMin - t.startMin)));
+              tb.onclick = function () { openActionModal(t); };
+              inner.appendChild(tb);
+              bar.appendChild(inner);
+              strip.appendChild(bar);
+            });
+            row.appendChild(strip);
+            wrap.appendChild(row);
+          });
+
+          scroller.appendChild(wrap);
+          card.appendChild(scroller);
+          ws.appendChild(card);
+        } else if (mode === 'month') {
+          var mg = getMonthGrid(anchorDateKey);
+          var mCard = el('div', 'card');
+          var mh = el('div', 'section-head');
+          mh.appendChild(el('h2', 'section-title', mg.monthLabel));
+          mh.appendChild(el('span', '', 'کلیک روی هر روز برای باز کردن تایم‌لاین'));
+          mCard.appendChild(mh);
+
+          var wdRow = el('div', 'month-grid');
+          ['شنبه', 'یکشنبه', 'دوشنبه', 'سه‌شنبه', 'چهارشنبه', 'پنج‌شنبه', 'جمعه'].forEach(function (w) {
+            wdRow.appendChild(el('div', 'month-wd', w));
+          });
+          mCard.appendChild(wdRow);
+
+          var grid = el('div', 'month-grid');
+          var todayK = toDateKey(new Date());
+          mg.cells.forEach(function (cell) {
+            var cEl = el('div', 'month-cell' + (cell.inMonth ? '' : ' other-month'));
+            var pd = fmtPersianDate(cell.dateKey);
+            var topRow = el('div', '');
+            topRow.style.display = 'flex';
+            topRow.style.justifyContent = 'space-between';
+            topRow.style.alignItems = 'center';
+
+            var numBtn = el('button', 'tabular', pd.dayNumber);
+            numBtn.style.fontSize = '12px';
+            numBtn.style.fontWeight = '700';
+            if (cell.dateKey === todayK) {
+              numBtn.style.background = 'var(--accent)';
+              numBtn.style.color = 'var(--accent-text)';
+              numBtn.style.borderRadius = '999px';
+              numBtn.style.padding = '1px 7px';
+            }
+            numBtn.onclick = function () { anchorDateKey = cell.dateKey; state.settings.viewMode = 'day'; saveState(); renderAll(); };
+            topRow.appendChild(numBtn);
+
+            var qAdd = el('button', '', '+');
+            qAdd.style.fontSize = '14px';
+            qAdd.style.color = 'var(--text-muted)';
+            qAdd.onclick = function () { openTaskModal(null, cell.dateKey, 540, 600); };
+            topRow.appendChild(qAdd);
+            cEl.appendChild(topRow);
+
+            var dTasks = state.tasks.filter(function (t) { return t.date === cell.dateKey; }).sort(function (a, b) { return a.startMin - b.startMin; });
+            dTasks.slice(0, 3).forEach(function (t) {
+              var cat = getCat(t.categoryId);
+              var col = t.colorOverride || (cat ? cat.color : 'blue');
+              var chip = el('button', 'month-chip c-' + col);
+              chip.appendChild(el('span', 'task-title-text', t.title));
+              chip.appendChild(el('span', 'mono-num', fmtDurCompact(t.endMin - t.startMin)));
+              chip.onclick = function () { openActionModal(t); };
+              cEl.appendChild(chip);
+            });
+            if (dTasks.length > 3) {
+              var more = el('button', '', '+ ' + faNum(dTasks.length - 3) + ' تسک دیگر');
+              more.style.fontSize = '10px';
+              more.style.color = 'var(--accent)';
+              more.style.textAlign = 'right';
+              more.onclick = function () { anchorDateKey = cell.dateKey; state.settings.viewMode = 'day'; saveState(); renderAll(); };
+              cEl.appendChild(more);
+            }
+            grid.appendChild(cEl);
+          });
+          mCard.appendChild(grid);
+          ws.appendChild(mCard);
+        }
+      }
+
+      function renderSidebar() {
+        var sb = document.getElementById('sidebar');
+        sb.classList.toggle('hidden-sidebar', !state.settings.showStatsSidebar);
+        if (!state.settings.showStatsSidebar) return;
+        sb.innerHTML = '';
+
+        var h = el('h2', 'section-title', 'گزارش ساعات انتخابی');
+        sb.appendChild(h);
+
+        var seg = el('div', 'segmented');
+        seg.style.display = 'grid';
+        seg.style.gridTemplateColumns = '1fr 1fr 1fr';
+        [['day', 'امروز'], ['week', 'این هفته'], ['month', 'این ماه']].forEach(function (pair) {
+          var b = el('button', 'seg-btn' + (state.settings.statsPeriod === pair[0] ? ' active' : ''), pair[1]);
+          b.onclick = function () { state.settings.statsPeriod = pair[0]; saveState(); renderSidebar(); };
+          seg.appendChild(b);
+        });
+        sb.appendChild(seg);
+
+        var stats = computeStats(state.settings.statsPeriod);
+        var sumBox = el('div', '');
+        sumBox.style.borderBottom = '1px solid var(--border-hairline)';
+        sumBox.style.paddingBottom = '10px';
+
+        var r1 = el('div', '');
+        r1.style.display = 'flex';
+        r1.style.justifyContent = 'space-between';
+        r1.appendChild(el('span', '', 'مجموع تکمیل‌شده'));
+        var totalEl = el('strong', '', stats.compMins > 0 ? fmtDurFa(stats.compMins) : '۰ دقیقه');
+        r1.appendChild(totalEl);
+        sumBox.appendChild(r1);
+
+        var r2 = el('div', '');
+        r2.style.display = 'flex';
+        r2.style.justifyContent = 'space-between';
+        r2.style.fontSize = '11px';
+        r2.style.color = 'var(--text-muted)';
+        r2.style.marginTop = '4px';
+        r2.appendChild(el('span', '', 'برنامه‌ریزی‌شده'));
+        r2.appendChild(el('span', '', (stats.planMins > 0 ? fmtDurFa(stats.planMins) : '۰ دقیقه') + ' · ' + faNum(stats.compCnt) + ' از ' + faNum(stats.totalCnt)));
+        sumBox.appendChild(r2);
+        sb.appendChild(sumBox);
+
+        if (!stats.cats.length) {
+          var p = el('p', '', 'تسکی با گزینه «محاسبه در گزارش» در این بازه نیست.');
+          p.style.fontSize = '12px';
+          p.style.color = 'var(--text-muted)';
+          p.style.margin = '0';
+          sb.appendChild(p);
+        } else {
+          stats.cats.forEach(function (c) {
+            var block = el('div', '');
+            block.style.display = 'flex';
+            block.style.flexDirection = 'column';
+            block.style.gap = '4px';
+            var row = el('div', '');
+            row.style.display = 'flex';
+            row.style.justifyContent = 'space-between';
+            row.style.fontSize = '12px';
+            var left = el('span', '');
+            left.style.display = 'flex';
+            left.style.alignItems = 'center';
+            left.style.gap = '6px';
+            left.appendChild(el('span', 'dot dot-' + c.color));
+            left.appendChild(el('span', '', c.name));
+            row.appendChild(left);
+            row.appendChild(el('strong', '', c.comp > 0 ? fmtDurFa(c.comp) : '۰ دقیقه'));
+            block.appendChild(row);
+
+            var pt = el('div', 'progress-track');
+            var pf = el('div', 'progress-fill dot-' + c.color);
+            pf.style.width = (c.plan > 0 ? Math.min(100, Math.round((c.comp / c.plan) * 100)) : 0) + '%';
+            pt.appendChild(pf);
+            block.appendChild(pt);
+            sb.appendChild(block);
+          });
+        }
+
+        var hr = el('hr', '');
+        hr.style.border = 'none';
+        hr.style.borderTop = '1px solid var(--border-hairline)';
+        hr.style.margin = '4px 0';
+        sb.appendChild(hr);
+
+        var catHead = el('div', '');
+        catHead.style.display = 'flex';
+        catHead.style.justifyContent = 'space-between';
+        catHead.style.alignItems = 'center';
+        catHead.appendChild(el('strong', '', 'دسته‌بندی‌ها'));
+        var addC = el('button', '', '+ دسته جدید');
+        addC.style.color = 'var(--accent)';
+        addC.style.fontSize = '12px';
+        addC.onclick = function () { openCatModal(null); };
+        catHead.appendChild(addC);
+        sb.appendChild(catHead);
+
+        state.categories.forEach(function (cat) {
+          var row = el('button', 'sidebar-cat-row');
+          row.type = 'button';
+          row.setAttribute('aria-label', 'ویرایش ' + cat.name);
+          var l = el('span', '');
+          l.style.display = 'flex';
+          l.style.alignItems = 'center';
+          l.style.gap = '8px';
+          l.appendChild(el('span', 'dot dot-' + cat.color));
+          l.appendChild(el('span', '', cat.name));
+          row.appendChild(l);
+
+          var rightWrap = el('span', '');
+          rightWrap.style.display = 'inline-flex';
+          rightWrap.style.alignItems = 'center';
+          rightWrap.style.gap = '8px';
+
+          var r = el('span', '', cat.trackByDefault ? 'محاسبه خودکار' : 'اختیاری');
+          r.style.fontSize = '11px';
+          r.style.color = 'var(--text-muted)';
+          rightWrap.appendChild(r);
+
+          var pencil = el('span', '');
+          pencil.style.display = 'inline-flex';
+          pencil.style.alignItems = 'center';
+          pencil.style.color = 'var(--text-muted)';
+          pencil.innerHTML = '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/></svg>';
+          rightWrap.appendChild(pencil);
+
+          row.appendChild(rightWrap);
+          row.onclick = function () { openCatModal(cat); };
+          sb.appendChild(row);
+        });
+      }
+
+      function applyThemeOnly() {
+        document.documentElement.classList.toggle('dark', state.settings.theme === 'dark');
+        syncSettingsControls();
+      }
+
+      function syncHeaderUI() {
+        document.documentElement.classList.toggle('dark', state.settings.theme === 'dark');
+        document.getElementById('rotate-label').textContent = 'چیدمان: ' + (state.settings.orientation === 'horizontal' ? 'افقی' : 'عمودی');
+        document.getElementById('btn-toggle-sidebar').classList.toggle('active', !!state.settings.showStatsSidebar);
+        var pd = fmtPersianDate(anchorDateKey);
+        document.getElementById('header-date-title').textContent = state.settings.viewMode === 'month' ? pd.monthYear : pd.full;
+
+        document.querySelectorAll('.nav-tab').forEach(function (btn) {
+          btn.classList.toggle('active', btn.dataset.view === state.settings.viewMode);
+        });
+        document.querySelectorAll('[data-gran]').forEach(function (btn) {
+          btn.classList.toggle('active', Number(btn.dataset.gran) === state.settings.granularity);
+        });
+        syncUndoRedoButtons();
+      }
+
+      // Preserve both window scrollY AND every .timeline-scroll position across full re-renders
+      function renderAll() {
+        var winY = window.scrollY;
+        var scrollSnapshot = {};
+        document.querySelectorAll('.timeline-scroll').forEach(function (box, idx) {
+          var key = box.dataset.scrollKey || ('idx-' + idx);
+          scrollSnapshot[key] = { left: box.scrollLeft, top: box.scrollTop };
+        });
+
+        syncHeaderUI();
+        renderWorkspace();
+        renderSidebar();
+
+        document.querySelectorAll('.timeline-scroll').forEach(function (box, idx) {
+          var key = box.dataset.scrollKey || ('idx-' + idx);
+          if (scrollSnapshot[key]) {
+            box.scrollLeft = scrollSnapshot[key].left;
+            box.scrollTop = scrollSnapshot[key].top;
+          }
+        });
+        if (window.scrollY !== winY) {
+          window.scrollTo(window.scrollX, winY);
+        }
+      }
+
+      /* ================= [SECTION: ACTION POPOVER MODAL] ================= */
+      var inspectingTaskId = null;
+
+      function closeActionModal() {
+        document.getElementById('action-modal').classList.remove('open');
+        inspectingTaskId = null;
+      }
+
+      function openActionModal(task) {
+        if (!task) return;
+        inspectingTaskId = task.id;
+        var cat = getCat(task.categoryId);
+        var col = task.colorOverride || (cat ? cat.color : 'blue');
+        var fmt = state.settings.timeFormat || '12h';
+        var dur = Math.max(5, task.endMin - task.startMin);
+
+        var header = document.getElementById('action-header');
+        header.className = 'c-' + col;
+        document.getElementById('action-cat').textContent =
+          (cat ? cat.name : 'سایر') +
+          (task.reminderMinutes != null ? (' · 🔔 ' + (task.reminderMinutes === 0 ? 'سر ساعت' : faNum(task.reminderMinutes) + 'د قبل')) : '');
+        document.getElementById('action-title').textContent = task.title;
+        var metaEl = document.getElementById('action-meta');
+        metaEl.innerHTML = '';
+        metaEl.appendChild(document.createTextNode(fmtPersianDate(task.date).full + ' · '));
+        var tSpan = el('span', 'mono-num', fmtTime(task.startMin, fmt) + ' – ' + fmtTime(task.endMin, fmt, true));
+        tSpan.dir = 'ltr';
+        tSpan.style.display = 'inline-block';
+        metaEl.appendChild(tSpan);
+        metaEl.appendChild(document.createTextNode(' · '));
+        var dSpan = el('span', 'mono-num', fmtDurCompact(dur));
+        dSpan.dir = 'ltr';
+        dSpan.style.display = 'inline-block';
+        metaEl.appendChild(dSpan);
+
+        var notesEl = document.getElementById('action-notes');
+        if (task.notes) {
+          notesEl.textContent = task.notes;
+          notesEl.style.display = 'block';
+        } else {
+          notesEl.style.display = 'none';
+        }
+
+        document.getElementById('act-complete').textContent = task.completed ? '✓ لغو تکمیل' : '✓ تکمیل تسک';
+        document.getElementById('act-repeat-panel').style.display = 'none';
+        document.getElementById('action-modal').classList.add('open');
+      }
+
+      document.getElementById('action-close').onclick = closeActionModal;
+      document.getElementById('action-modal').onclick = function (e) {
+        if (e.target === this) closeActionModal();
+      };
+
+      document.getElementById('act-complete').onclick = function () {
+        var t = state.tasks.find(function (x) { return x.id === inspectingTaskId; });
+        if (t) { pushUndo(); t.completed = !t.completed; saveState(); renderAll(); }
+        closeActionModal();
+      };
+      document.getElementById('act-edit').onclick = function () {
+        var t = state.tasks.find(function (x) { return x.id === inspectingTaskId; });
+        closeActionModal();
+        if (t) openTaskModal(t);
+      };
+      document.getElementById('act-delete').onclick = function () {
+        if (inspectingTaskId) {
+          pushUndo();
+          state.tasks = state.tasks.filter(function (x) { return x.id !== inspectingTaskId; });
+          saveState();
+          renderAll();
+        }
+        closeActionModal();
+      };
+      document.getElementById('act-copy-tomorrow').onclick = function () {
+        var t = state.tasks.find(function (x) { return x.id === inspectingTaskId; });
+        if (t) {
+          pushUndo();
+          state.tasks = state.tasks.concat(generateRepeatedTasks(t, 'tomorrow', 1));
+          saveState();
+          renderAll();
+        }
+        closeActionModal();
+      };
+      document.getElementById('act-repeat-toggle').onclick = function () {
+        var panel = document.getElementById('act-repeat-panel');
+        panel.style.display = panel.style.display === 'none' ? 'flex' : 'none';
+      };
+
+      function applyRepeat(mode, count) {
+        var t = state.tasks.find(function (x) { return x.id === inspectingTaskId; });
+        if (t) {
+          pushUndo();
+          state.tasks = state.tasks.concat(generateRepeatedTasks(t, mode, count));
+          saveState();
+          renderAll();
+        }
+        closeActionModal();
+      }
+      document.getElementById('rep-daily-7').onclick = function () { applyRepeat('daily', 7); };
+      document.getElementById('rep-weekly-4').onclick = function () { applyRepeat('weekly', 4); };
+      document.getElementById('rep-month').onclick = function () { applyRepeat('month', 31); };
+      document.getElementById('rep-custom-apply').onclick = function () {
+        var cnt = Math.max(1, Math.min(60, Number(document.getElementById('rep-custom-days').value) || 7));
+        applyRepeat('daily', cnt);
+      };
+
+      /* ================= [SECTION: TASK & CATEGORY MODALS] ================= */
+      var editingTaskId = null;
+      var modalColor = 'blue';
+
+      function populateTimeSelects() {
+        var fmt = state.settings.timeFormat || '12h';
+        var sh = document.getElementById('f-sh');
+        var eh = document.getElementById('f-eh');
+        var sm = document.getElementById('f-sm');
+        var em = document.getElementById('f-em');
+        var sp = document.getElementById('f-sp');
+        var ep = document.getElementById('f-ep');
+        sh.innerHTML = ''; eh.innerHTML = ''; sm.innerHTML = ''; em.innerHTML = '';
+
+        if (fmt === '12h') {
+          [12, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11].forEach(function (h12) {
+            sh.appendChild(new Option(String(h12), h12));
+            eh.appendChild(new Option(String(h12), h12));
+          });
+          sp.style.display = 'inline-block';
+          ep.style.display = 'inline-block';
+        } else {
+          for (var h = 0; h < 24; h++) sh.appendChild(new Option(String(h).padStart(2, '0'), h));
+          for (var h2 = 0; h2 <= 24; h2++) eh.appendChild(new Option(String(h2).padStart(2, '0'), h2));
+          sp.style.display = 'none';
+          ep.style.display = 'none';
+        }
+
+        for (var m = 0; m < 60; m += 5) {
+          sm.appendChild(new Option(String(m).padStart(2, '0'), m));
+          em.appendChild(new Option(String(m).padStart(2, '0'), m));
+        }
+      }
+
+      function readFormTimes() {
+        var fmt = state.settings.timeFormat || '12h';
+        var s, e;
+        if (fmt === '12h') {
+          s = from12Parts(Number(document.getElementById('f-sh').value), Number(document.getElementById('f-sm').value), document.getElementById('f-sp').value);
+          var rawE = from12Parts(Number(document.getElementById('f-eh').value), Number(document.getElementById('f-em').value), document.getElementById('f-ep').value);
+          e = rawE === 0 ? MINUTES_IN_DAY : rawE;
+        } else {
+          s = Number(document.getElementById('f-sh').value) * 60 + Number(document.getElementById('f-sm').value);
+          var eh = Number(document.getElementById('f-eh').value);
+          e = eh === 24 ? MINUTES_IN_DAY : eh * 60 + Number(document.getElementById('f-em').value);
+        }
+        return { s: s, e: e };
+      }
+
+      function updateDurPreview() {
+        var fmt = state.settings.timeFormat || '12h';
+        var eh = Number(document.getElementById('f-eh').value);
+        document.getElementById('f-em').disabled = (fmt === '24h' && eh === 24);
+        var times = readFormTimes();
+        document.getElementById('f-dur-preview').textContent = times.e > times.s ? fmtDurFa(times.e - times.s) : 'نامعتبر';
+      }
+      ['f-sh', 'f-sm', 'f-sp', 'f-eh', 'f-em', 'f-ep'].forEach(function (id) {
+        document.getElementById(id).addEventListener('change', updateDurPreview);
+      });
+
+      function renderSwatches(containerId, activeColor, onPick) {
+        var box = document.getElementById(containerId);
+        box.innerHTML = '';
+        COLORS.forEach(function (c) {
+          var b = el('button', 'swatch-btn dot-' + c + (c === activeColor ? ' selected' : ''));
+          b.type = 'button';
+          b.onclick = function () { onPick(c); renderSwatches(containerId, c, onPick); };
+          box.appendChild(b);
+        });
+      }
+
+      function openTaskModal(task, defDate, defStart, defEnd, defLane) {
+        editingTaskId = task ? task.id : null;
+        document.getElementById('task-modal-heading').textContent = task ? 'ویرایش تسک' : 'تسک جدید';
+        document.getElementById('task-error').style.display = 'none';
+        populateTimeSelects();
+
+        var catSel = document.getElementById('f-cat');
+        catSel.innerHTML = '';
+        state.categories.forEach(function (c) { catSel.appendChild(new Option(c.name, c.id)); });
+
+        var d = task ? task.date : (defDate || anchorDateKey);
+        var s = task ? task.startMin : (defStart != null ? defStart : 540);
+        var e = task ? task.endMin : (defEnd != null ? defEnd : 600);
+        var cat = getCat(task ? task.categoryId : state.categories[0].id) || state.categories[0];
+
+        document.getElementById('f-title').value = task ? task.title : '';
+        document.getElementById('f-date').value = d;
+        catSel.value = cat.id;
+
+        if ((state.settings.timeFormat || '12h') === '12h') {
+          var sp = to12Parts(s);
+          document.getElementById('f-sh').value = sp.hour12;
+          document.getElementById('f-sm').value = sp.minute;
+          document.getElementById('f-sp').value = sp.period;
+          if (e === MINUTES_IN_DAY) {
+            document.getElementById('f-eh').value = 12;
+            document.getElementById('f-em').value = 0;
+            document.getElementById('f-ep').value = 'AM';
+          } else {
+            var ep = to12Parts(e);
+            document.getElementById('f-eh').value = ep.hour12;
+            document.getElementById('f-em').value = ep.minute;
+            document.getElementById('f-ep').value = ep.period;
+          }
+        } else {
+          document.getElementById('f-sh').value = Math.floor(s / 60);
+          document.getElementById('f-sm').value = s % 60;
+          document.getElementById('f-eh').value = Math.floor(e / 60);
+          document.getElementById('f-em').value = e % 60;
+        }
+
+        document.getElementById('f-completed').checked = task ? !!task.completed : false;
+        document.getElementById('f-track').checked = task ? !!task.trackInStats : !!cat.trackByDefault;
+        document.getElementById('f-notes').value = task && task.notes ? task.notes : '';
+        document.getElementById('f-lane').value = task && typeof task.manualLane === 'number'
+          ? String(task.manualLane)
+          : (typeof defLane === 'number' && defLane >= 0 ? String(defLane) : 'auto');
+        var remVal = task ? task.reminderMinutes : state.settings.defaultReminderMinutes;
+        document.getElementById('f-reminder').value = remVal == null ? 'none' : String(remVal);
+
+        document.getElementById('f-delete-btn').style.display = task ? 'inline-flex' : 'none';
+        document.getElementById('f-delete-spacer').style.display = task ? 'none' : 'inline';
+
+        modalColor = (task && task.colorOverride) || cat.color;
+        renderSwatches('f-colors', modalColor, function (c) { modalColor = c; });
+        updateDurPreview();
+        document.getElementById('task-modal').classList.add('open');
+        setTimeout(function () {
+          try { document.getElementById('f-title').focus({ preventScroll: true }); } catch (ex) {}
+        }, 30);
+      }
+
+      document.getElementById('f-cat').addEventListener('change', function () {
+        if (!editingTaskId) {
+          var c = getCat(this.value);
+          if (c) {
+            document.getElementById('f-track').checked = !!c.trackByDefault;
+            modalColor = c.color;
+            renderSwatches('f-colors', modalColor, function (nc) { modalColor = nc; });
+          }
+        }
+      });
+
+      document.getElementById('task-form').addEventListener('submit', function (ev) {
+        ev.preventDefault();
+        var title = document.getElementById('f-title').value.trim();
+        var err = document.getElementById('task-error');
+        if (!title) {
+          err.textContent = 'لطفاً عنوان تسک را وارد کنید.';
+          err.style.display = 'block';
+          return;
+        }
+        var times = readFormTimes();
+        if (times.e <= times.s) {
+          err.textContent = 'زمان پایان باید بعد از زمان شروع باشد.';
+          err.style.display = 'block';
+          return;
+        }
+
+        var laneVal = document.getElementById('f-lane').value;
+        var remRaw = document.getElementById('f-reminder').value;
+        var payload = {
+          id: editingTaskId || ('t-' + Date.now() + '-' + Math.random().toString(36).slice(2, 6)),
+          title: title,
+          date: document.getElementById('f-date').value || anchorDateKey,
+          startMin: times.s,
+          endMin: times.e,
+          categoryId: document.getElementById('f-cat').value,
+          colorOverride: modalColor,
+          completed: document.getElementById('f-completed').checked,
+          trackInStats: document.getElementById('f-track').checked,
+          notes: document.getElementById('f-notes').value.trim(),
+          manualLane: laneVal === 'auto' ? undefined : Number(laneVal),
+          reminderMinutes: remRaw === 'none' ? null : Number(remRaw)
+        };
+
+        pushUndo();
+        if (editingTaskId) {
+          state.tasks = state.tasks.map(function (t) { return t.id === editingTaskId ? payload : t; });
+        } else {
+          state.tasks.push(payload);
+        }
+        saveState();
+        document.getElementById('task-modal').classList.remove('open');
+        renderAll();
+      });
+
+      document.getElementById('f-delete-btn').onclick = function () {
+        if (editingTaskId) {
+          pushUndo();
+          state.tasks = state.tasks.filter(function (t) { return t.id !== editingTaskId; });
+          saveState();
+        }
+        document.getElementById('task-modal').classList.remove('open');
+        renderAll();
+      };
+      document.getElementById('task-modal-close').onclick = function () { document.getElementById('task-modal').classList.remove('open'); };
+      document.getElementById('f-cancel-btn').onclick = function () { document.getElementById('task-modal').classList.remove('open'); };
+      document.getElementById('task-modal').onclick = function (e) { if (e.target === this) this.classList.remove('open'); };
+
+      /* Category modal */
+      var editingCatId = null;
+      var catColor = 'emerald';
+
+      function openCatModal(cat) {
+        editingCatId = cat ? cat.id : null;
+        document.getElementById('cat-modal-heading').textContent = cat ? 'ویرایش دسته‌بندی' : 'دسته‌بندی جدید';
+        document.getElementById('c-name').value = cat ? cat.name : '';
+        document.getElementById('c-track').checked = cat ? !!cat.trackByDefault : false;
+        catColor = cat ? cat.color : 'emerald';
+        renderSwatches('c-colors', catColor, function (c) { catColor = c; });
+        document.getElementById('c-delete-btn').style.display = (cat && state.categories.length > 1) ? 'inline-flex' : 'none';
+        document.getElementById('cat-modal').classList.add('open');
+      }
+
+      document.getElementById('cat-form').addEventListener('submit', function (ev) {
+        ev.preventDefault();
+        var name = document.getElementById('c-name').value.trim();
+        if (!name) return;
+        var payload = {
+          id: editingCatId || ('c-' + Date.now()),
+          name: name,
+          color: catColor,
+          trackByDefault: document.getElementById('c-track').checked
+        };
+        if (editingCatId) {
+          state.categories = state.categories.map(function (c) { return c.id === editingCatId ? payload : c; });
+        } else {
+          state.categories.push(payload);
+        }
+        saveState();
+        document.getElementById('cat-modal').classList.remove('open');
+        renderAll();
+        renderSettingsCategories();
+      });
+
+      document.getElementById('c-delete-btn').onclick = function () {
+        if (editingCatId && state.categories.length > 1) {
+          if (state.tasks.some(function (t) { return t.categoryId === editingCatId; })) {
+            pushUndo();
+          }
+          state.categories = state.categories.filter(function (c) { return c.id !== editingCatId; });
+          var fallback = state.categories[0].id;
+          state.tasks.forEach(function (t) { if (t.categoryId === editingCatId) t.categoryId = fallback; });
+          saveState();
+        }
+        document.getElementById('cat-modal').classList.remove('open');
+        renderAll();
+        renderSettingsCategories();
+      };
+      document.getElementById('cat-modal-close').onclick = function () { document.getElementById('cat-modal').classList.remove('open'); };
+      document.getElementById('c-cancel-btn').onclick = function () { document.getElementById('cat-modal').classList.remove('open'); };
+      document.getElementById('cat-modal').onclick = function (e) { if (e.target === this) this.classList.remove('open'); };
+
+      /* ================= [SECTION: SETTINGS MODAL & CLOUD SYNC] ================= */
+      function setSyncStatus(type, text) {
+        var elMsg = document.getElementById('sync-status-msg');
+        if (!text) { elMsg.style.display = 'none'; return; }
+        elMsg.className = 'status-msg ' + (type === 'ok' ? 'ok' : 'err');
+        elMsg.textContent = text;
+        elMsg.style.display = 'block';
+      }
+
+      function renderSettingsCategories() {
+        var list = document.getElementById('set-cat-list');
+        if (!list) return;
+        list.innerHTML = '';
+        state.categories.forEach(function (cat) {
+          var row = el('div', 'check-card');
+          row.style.flexDirection = 'row';
+          row.style.alignItems = 'center';
+          row.style.justifyContent = 'space-between';
+          row.style.padding = '8px 12px';
+
+          var l = el('div', '');
+          l.style.display = 'flex';
+          l.style.alignItems = 'center';
+          l.style.gap = '8px';
+          l.appendChild(el('span', 'dot dot-' + cat.color));
+          var nm = el('strong', '', cat.name);
+          nm.style.fontSize = '13px';
+          l.appendChild(nm);
+
+          var r = el('div', '');
+          r.style.display = 'flex';
+          r.style.alignItems = 'center';
+          r.style.gap = '10px';
+          var tag = el('span', '', cat.trackByDefault ? 'محاسبه خودکار' : 'اختیاری');
+          tag.style.fontSize = '11px';
+          tag.style.color = 'var(--text-muted)';
+          var editBtn = el('button', 'btn-outline', 'ویرایش');
+          editBtn.type = 'button';
+          editBtn.onclick = function () { openCatModal(cat); };
+          r.appendChild(tag);
+          r.appendChild(editBtn);
+
+          row.appendChild(l);
+          row.appendChild(r);
+          list.appendChild(row);
+        });
+      }
+
+      function syncSettingsControls() {
+        document.getElementById('set-theme-dark').classList.toggle('active', state.settings.theme === 'dark');
+        document.getElementById('set-theme-light').classList.toggle('active', state.settings.theme === 'light');
+        document.getElementById('set-fmt-12').classList.toggle('active', (state.settings.timeFormat || '12h') === '12h');
+        document.getElementById('set-fmt-24').classList.toggle('active', state.settings.timeFormat === '24h');
+        document.getElementById('set-ori-h').classList.toggle('active', state.settings.orientation === 'horizontal');
+        document.getElementById('set-ori-v').classList.toggle('active', state.settings.orientation === 'vertical');
+        document.querySelectorAll('[data-set-gran]').forEach(function (b) {
+          b.classList.toggle('active', Number(b.dataset.setGran) === state.settings.granularity);
+        });
+        document.getElementById('set-notif-enabled').checked = !!state.settings.notificationsEnabled;
+        document.getElementById('set-default-reminder').value =
+          state.settings.defaultReminderMinutes == null ? 'none' : String(state.settings.defaultReminderMinutes);
+        document.getElementById('set-sync-key').value = state.settings.syncKey || '';
+        document.getElementById('set-sync-url').value = state.settings.syncServerUrl || DEFAULT_SYNC_SERVER;
+        document.getElementById('set-gist-token').value = state.settings.gistToken || '';
+        document.getElementById('set-gist-id').value = state.settings.gistId || '';
+        document.getElementById('set-last-sync').textContent = state.settings.lastSyncedAt
+          ? ('آخرین سینک: ' + new Date(state.settings.lastSyncedAt).toLocaleTimeString('fa-IR'))
+          : '';
+        var permBtn = document.getElementById('set-notif-perm');
+        if ('Notification' in window && Notification.permission === 'granted') {
+          permBtn.textContent = '✓ دسترسی نوتیفیکیشن مرورگر فعال است';
+        }
+      }
+
+      function openSettingsModal() {
+        setSyncStatus(null, '');
+        syncSettingsControls();
+        renderSettingsCategories();
+        document.getElementById('settings-modal').classList.add('open');
+      }
+      function closeSettingsModal() {
+        document.getElementById('settings-modal').classList.remove('open');
+      }
+
+      document.getElementById('btn-settings').onclick = openSettingsModal;
+      document.getElementById('settings-modal-close').onclick = closeSettingsModal;
+      document.getElementById('settings-modal').onclick = function (e) { if (e.target === this) closeSettingsModal(); };
+
+      document.querySelectorAll('.settings-tab').forEach(function (tabBtn) {
+        tabBtn.onclick = function () {
+          var target = tabBtn.dataset.stab;
+          document.querySelectorAll('.settings-tab').forEach(function (b) { b.classList.toggle('active', b === tabBtn); });
+          document.querySelectorAll('.stab-pane').forEach(function (pane) {
+            pane.style.display = pane.id === ('stab-' + target) ? 'flex' : 'none';
+          });
+          setSyncStatus(null, '');
+        };
+      });
+
+      // Theme buttons update DOM class directly WITHOUT destroying timeline scroll
+      document.getElementById('set-theme-dark').onclick = function () {
+        state.settings.theme = 'dark'; saveState(); applyThemeOnly();
+      };
+      document.getElementById('set-theme-light').onclick = function () {
+        state.settings.theme = 'light'; saveState(); applyThemeOnly();
+      };
+      document.getElementById('set-fmt-12').onclick = function () {
+        state.settings.timeFormat = '12h'; saveState(); syncSettingsControls(); renderAll();
+      };
+      document.getElementById('set-fmt-24').onclick = function () {
+        state.settings.timeFormat = '24h'; saveState(); syncSettingsControls(); renderAll();
+      };
+      document.getElementById('set-ori-h').onclick = function () {
+        state.settings.orientation = 'horizontal'; saveState(); syncSettingsControls(); renderAll();
+      };
+      document.getElementById('set-ori-v').onclick = function () {
+        state.settings.orientation = 'vertical'; saveState(); syncSettingsControls(); renderAll();
+      };
+      document.querySelectorAll('[data-set-gran]').forEach(function (b) {
+        b.onclick = function () {
+          state.settings.granularity = Number(b.dataset.setGran); saveState(); syncSettingsControls(); renderAll();
+        };
+      });
+      document.getElementById('set-add-cat').onclick = function () { openCatModal(null); };
+      document.getElementById('set-notif-enabled').onchange = function () {
+        state.settings.notificationsEnabled = this.checked; saveState();
+      };
+      document.getElementById('set-default-reminder').onchange = function () {
+        state.settings.defaultReminderMinutes = this.value === 'none' ? null : Number(this.value); saveState();
+      };
+      document.getElementById('set-notif-perm').onclick = function () {
+        if (!('Notification' in window)) return;
+        Notification.requestPermission().then(function () { syncSettingsControls(); });
+      };
+      document.getElementById('set-notif-test').onclick = playChime;
+
+      document.getElementById('set-sync-key').oninput = function () { state.settings.syncKey = this.value; saveState(); };
+      document.getElementById('set-sync-url').oninput = function () { state.settings.syncServerUrl = this.value; saveState(); };
+      document.getElementById('set-gist-token').oninput = function () { state.settings.gistToken = this.value; saveState(); };
+      document.getElementById('set-gist-id').oninput = function () { state.settings.gistId = this.value; saveState(); };
+
+      document.getElementById('set-sync-push').onclick = function () {
+        var key = (state.settings.syncKey || '').trim().replace(/[^a-zA-Z0-9_-]/g, '');
+        var url = (state.settings.syncServerUrl || DEFAULT_SYNC_SERVER).replace(/\/+$/, '');
+        if (key.length < 4) { setSyncStatus('err', 'کد همگام‌سازی باید حداقل ۴ کاراکتر انگلیسی یا عدد باشد.'); return; }
+        setSyncStatus(null, '');
+        fetch(url + '/api/sync/' + encodeURIComponent(key), {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ tasks: state.tasks, categories: state.categories, settings: state.settings })
+        }).then(function (r) { return r.json().then(function (j) { return { ok: r.ok, j: j }; }); })
+          .then(function (res) {
+            if (!res.ok) { setSyncStatus('err', res.j.error || 'خطا در ارسال به ابر.'); return; }
+            state.settings.lastSyncedAt = res.j.updatedAt || new Date().toISOString();
+            saveState();
+            syncSettingsControls();
+            setSyncStatus('ok', 'اطلاعات روی سرور ابری ذخیره شد. با همین کد در دستگاه دیگر دریافت کنید.');
+          }).catch(function () { setSyncStatus('err', 'خطا در اتصال به سرور همگام‌سازی.'); });
+      };
+
+      document.getElementById('set-sync-pull').onclick = function () {
+        var key = (state.settings.syncKey || '').trim().replace(/[^a-zA-Z0-9_-]/g, '');
+        var url = (state.settings.syncServerUrl || DEFAULT_SYNC_SERVER).replace(/\/+$/, '');
+        if (key.length < 4) { setSyncStatus('err', 'کد همگام‌سازی معتبر وارد کنید.'); return; }
+        setSyncStatus(null, '');
+        fetch(url + '/api/sync/' + encodeURIComponent(key))
+          .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, j: j }; }); })
+          .then(function (res) {
+            if (!res.ok) { setSyncStatus('err', res.j.error || 'داده‌ای یافت نشد.'); return; }
+            if (Array.isArray(res.j.tasks) && Array.isArray(res.j.categories)) {
+              pushUndo();
+              state.tasks = res.j.tasks;
+              state.categories = res.j.categories;
+              if (res.j.settings) state.settings = mergeSettings(Object.assign({}, state.settings, res.j.settings));
+              state.settings.lastSyncedAt = res.j.updatedAt || new Date().toISOString();
+              saveState();
+              syncSettingsControls();
+              renderAll();
+              renderSettingsCategories();
+              setSyncStatus('ok', 'اطلاعات با موفقیت از ابر دریافت شد.');
+            }
+          }).catch(function () { setSyncStatus('err', 'خطا در ارتباط با سرور.'); });
+      };
+
+      document.getElementById('set-gist-push').onclick = function () {
+        var token = (state.settings.gistToken || '').trim();
+        var gid = (state.settings.gistId || '').trim();
+        if (!token) { setSyncStatus('err', 'لطفاً GitHub Token را وارد کنید.'); return; }
+        var body = {
+          description: 'ZamanNegar Sync Backup',
+          public: false,
+          files: {
+            'zamannegar-sync.json': {
+              content: JSON.stringify({ updatedAt: new Date().toISOString(), tasks: state.tasks, categories: state.categories, settings: state.settings }, null, 2)
+            }
+          }
+        };
+        fetch(gid ? ('https://api.github.com/gists/' + encodeURIComponent(gid)) : 'https://api.github.com/gists', {
+          method: gid ? 'PATCH' : 'POST',
+          headers: { Authorization: 'Bearer ' + token, Accept: 'application/vnd.github+json', 'Content-Type': 'application/json' },
+          body: JSON.stringify(body)
+        }).then(function (r) { return r.json().then(function (j) { return { ok: r.ok, j: j }; }); })
+          .then(function (res) {
+            if (!res.ok) { setSyncStatus('err', res.j.message || 'خطا در ذخیره Gist.'); return; }
+            state.settings.gistId = res.j.id;
+            state.settings.lastSyncedAt = new Date().toISOString();
+            saveState();
+            syncSettingsControls();
+            setSyncStatus('ok', 'بکاپ دائمی در GitHub Gist ذخیره شد (' + res.j.id + ').');
+          }).catch(function () { setSyncStatus('err', 'خطا در ارتباط با GitHub.'); });
+      };
+
+      document.getElementById('set-gist-pull').onclick = function () {
+        var token = (state.settings.gistToken || '').trim();
+        var gid = (state.settings.gistId || '').trim();
+        if (!token || !gid) { setSyncStatus('err', 'Token و Gist ID هر دو لازم هستند.'); return; }
+        fetch('https://api.github.com/gists/' + encodeURIComponent(gid), {
+          headers: { Authorization: 'Bearer ' + token, Accept: 'application/vnd.github+json' }
+        }).then(function (r) { return r.json().then(function (j) { return { ok: r.ok, j: j }; }); })
+          .then(function (res) {
+            if (!res.ok) { setSyncStatus('err', res.j.message || 'خطا در خواندن Gist.'); return; }
+            var file = res.j.files && res.j.files['zamannegar-sync.json'];
+            if (!file || !file.content) { setSyncStatus('err', 'فایل بکاپ داخل Gist پیدا نشد.'); return; }
+            var parsed = JSON.parse(file.content);
+            if (Array.isArray(parsed.tasks) && Array.isArray(parsed.categories)) {
+              pushUndo();
+              state.tasks = parsed.tasks;
+              state.categories = parsed.categories;
+              saveState();
+              renderAll();
+              renderSettingsCategories();
+              setSyncStatus('ok', 'اطلاعات از GitHub Gist بازیابی شد.');
+            }
+          }).catch(function () { setSyncStatus('err', 'خطا در خواندن از GitHub.'); });
+      };
+
+      /* ================= [SECTION: GLOBAL ESCAPE, UNDO/REDO & TOP CONTROLS] ================= */
+      window.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') {
+          var ids = ['task-modal', 'cat-modal', 'settings-modal', 'action-modal'];
+          var closedAny = false;
+          ids.forEach(function (id) {
+            var m = document.getElementById(id);
+            if (m && m.classList.contains('open')) {
+              m.classList.remove('open');
+              closedAny = true;
+            }
+          });
+          if (closedAny) {
+            inspectingTaskId = null;
+            e.preventDefault();
+          }
+          return;
+        }
+
+        if ((e.ctrlKey || e.metaKey) && !e.altKey) {
+          var target = e.target;
+          if (
+            target &&
+            (target.tagName === 'INPUT' ||
+              target.tagName === 'TEXTAREA' ||
+              target.tagName === 'SELECT' ||
+              target.isContentEditable)
+          ) {
+            return;
+          }
+          var lowerKey = (e.key || '').toLowerCase();
+          if (e.code === 'KeyZ' || lowerKey === 'z') {
+            e.preventDefault();
+            if (e.shiftKey) performRedo();
+            else performUndo();
+          } else if (e.code === 'KeyY' || lowerKey === 'y') {
+            e.preventDefault();
+            performRedo();
+          }
+        }
+      });
+
+      document.getElementById('btn-undo').onclick = performUndo;
+      document.getElementById('btn-redo').onclick = performRedo;
+
+      document.querySelectorAll('.nav-tab').forEach(function (btn) {
+        btn.onclick = function () {
+          state.settings.viewMode = btn.dataset.view;
+          saveState();
+          renderAll();
+        };
+      });
+
+      document.querySelectorAll('[data-gran]').forEach(function (btn) {
+        btn.onclick = function () {
+          state.settings.granularity = Number(btn.dataset.gran);
+          saveState();
+          renderAll();
+        };
+      });
+
+      document.getElementById('btn-rotate').onclick = function () {
+        state.settings.orientation = state.settings.orientation === 'horizontal' ? 'vertical' : 'horizontal';
+        saveState();
+        renderAll();
+      };
+
+      document.getElementById('btn-toggle-sidebar').onclick = function () {
+        state.settings.showStatsSidebar = !state.settings.showStatsSidebar;
+        saveState();
+        renderAll();
+      };
+
+      document.getElementById('btn-today').onclick = function () {
+        anchorDateKey = toDateKey(new Date());
+        renderAll();
+      };
+
+      document.getElementById('btn-prev-date').onclick = function () {
+        var step = state.settings.viewMode === 'week' ? -7 : state.settings.viewMode === 'month' ? -30 : state.settings.viewMode === 'stacked' ? -state.settings.stackedCount : -1;
+        anchorDateKey = addDays(anchorDateKey, step);
+        renderAll();
+      };
+
+      document.getElementById('btn-next-date').onclick = function () {
+        var step = state.settings.viewMode === 'week' ? 7 : state.settings.viewMode === 'month' ? 30 : state.settings.viewMode === 'stacked' ? state.settings.stackedCount : 1;
+        anchorDateKey = addDays(anchorDateKey, step);
+        renderAll();
+      };
+
+      document.getElementById('btn-new-task').onclick = function () { openTaskModal(null, anchorDateKey, 540, 600); };
+      document.getElementById('btn-fab').onclick = function () { openTaskModal(null, anchorDateKey, 540, 600); };
+
+      /* JSON Backup & Restore */
+      document.getElementById('btn-export').onclick = function () {
+        var blob = new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' });
+        var a = document.createElement('a');
+        a.href = URL.createObjectURL(blob);
+        a.download = 'zamannegar-backup-' + toDateKey(new Date()) + '.json';
+        a.click();
+      };
+      document.getElementById('btn-import').onclick = function () {
+        document.getElementById('import-file-input').click();
+      };
+      document.getElementById('import-file-input').addEventListener('change', function (e) {
+        var file = e.target.files[0];
+        if (!file) return;
+        var reader = new FileReader();
+        reader.onload = function (ev) {
+          try {
+            var parsed = JSON.parse(ev.target.result);
+            if (parsed && Array.isArray(parsed.tasks) && Array.isArray(parsed.categories)) {
+              pushUndo();
+              state.tasks = parsed.tasks;
+              state.categories = parsed.categories;
+              if (parsed.settings) state.settings = mergeSettings(parsed.settings);
+              saveState();
+              renderAll();
+              renderSettingsCategories();
+              setSyncStatus('ok', 'فایل پشتیبان با موفقیت بازیابی شد.');
+            } else {
+              setSyncStatus('err', 'ساختار فایل پشتیبان معتبر نیست.');
+            }
+          } catch (err) {
+            setSyncStatus('err', 'خطا در خواندن فایل JSON.');
+          }
+        };
+        reader.readAsText(file);
+        e.target.value = '';
+      });
+
+      renderAll();
+    })();
+  </script>
+</body>
+</html>

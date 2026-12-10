@@ -1,0 +1,78 @@
+import type {ColorPaletteEntry, TaskColorId} from '../types/timeline';
+
+export const TASK_COLORS: Record<TaskColorId, ColorPaletteEntry> = {
+  blue: {
+    id: 'blue',
+    labelFa: 'آبی لاجوردی',
+    bgClass: 'bg-[#1A73E8] dark:bg-[#1967D2]',
+    borderClass: 'border-[#1557B0] dark:border-[#669DF6]',
+    textClass: 'text-white dark:text-white',
+    dotClass: 'bg-[#1A73E8] dark:bg-[#669DF6]',
+    hex: '#1A73E8',
+  },
+  emerald: {
+    id: 'emerald',
+    labelFa: 'سبز زمردی',
+    bgClass: 'bg-[#0B8043] dark:bg-[#0D7A3E]',
+    borderClass: 'border-[#076032] dark:border-[#34D399]',
+    textClass: 'text-white dark:text-white',
+    dotClass: 'bg-[#0B8043] dark:bg-[#34D399]',
+    hex: '#0B8043',
+  },
+  amber: {
+    id: 'amber',
+    labelFa: 'نارنجی گرم',
+    bgClass: 'bg-[#E67C00] dark:bg-[#D96B00]',
+    borderClass: 'border-[#B45309] dark:border-[#FBBF24]',
+    textClass: 'text-white dark:text-white',
+    dotClass: 'bg-[#F59E0B] dark:bg-[#FBBF24]',
+    hex: '#F59E0B',
+  },
+  rose: {
+    id: 'rose',
+    labelFa: 'قرمز گوجه‌ای',
+    bgClass: 'bg-[#D93025] dark:bg-[#C5221F]',
+    borderClass: 'border-[#A50E0E] dark:border-[#F28B82]',
+    textClass: 'text-white dark:text-white',
+    dotClass: 'bg-[#D93025] dark:bg-[#FB7185]',
+    hex: '#D93025',
+  },
+  violet: {
+    id: 'violet',
+    labelFa: 'بنفش',
+    bgClass: 'bg-[#8E24AA] dark:bg-[#7B1FA2]',
+    borderClass: 'border-[#6A1B9A] dark:border-[#CE93D8]',
+    textClass: 'text-white dark:text-white',
+    dotClass: 'bg-[#8E24AA] dark:bg-[#C084FC]',
+    hex: '#8E24AA',
+  },
+  teal: {
+    id: 'teal',
+    labelFa: 'فیروزه‌ای',
+    bgClass: 'bg-[#00897B] dark:bg-[#00796B]',
+    borderClass: 'border-[#00695C] dark:border-[#4DB6AC]',
+    textClass: 'text-white dark:text-white',
+    dotClass: 'bg-[#00897B] dark:bg-[#2DD4BF]',
+    hex: '#00897B',
+  },
+  indigo: {
+    id: 'indigo',
+    labelFa: 'نیلی',
+    bgClass: 'bg-[#3F51B5] dark:bg-[#3949AB]',
+    borderClass: 'border-[#283593] dark:border-[#9FA8DA]',
+    textClass: 'text-white dark:text-white',
+    dotClass: 'bg-[#3F51B5] dark:bg-[#818CF8]',
+    hex: '#3F51B5',
+  },
+  slate: {
+    id: 'slate',
+    labelFa: 'ذغالی',
+    bgClass: 'bg-[#475569] dark:bg-[#334155]',
+    borderClass: 'border-[#334155] dark:border-[#94A3B8]',
+    textClass: 'text-white dark:text-slate-100',
+    dotClass: 'bg-[#64748B] dark:bg-[#94A3B8]',
+    hex: '#475569',
+  },
+};
+
+export const COLOR_PALETTE_LIST: ColorPaletteEntry[] = Object.values(TASK_COLORS);

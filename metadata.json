@@ -1,0 +1,6 @@
+{
+  "name": "زمان‌نگار — تایم‌لاین روزانه و تقویم چندلایه",
+  "description": "برنامه تایم‌لاین روزانه افقی و عمودی با دقت ۵ دقیقه، تسک‌های چندلایه، درگ‌اند‌دراپ، دسته‌بندی و محاسبه اختیاری ساعات مطالعه و کار.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
